@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amora Hartley — Wren Harbor Sweet Romance | Holiday Publications</title>
+<meta name="description" content="Wren Harbor Sweet Romance by Amora Hartley: three cozy small-town short-story collections set in a little Maine harbor town. Ebooks and audiobooks in English, Spanish and German on Google Play.">
+<link rel="canonical" href="https://planmytravelapp.com/amora-hartley.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amora Hartley — Wren Harbor Sweet Romance">
+<meta property="og:description" content="Cozy small-town love stories with real kisses and nothing explicit. In English, Spanish and German.">
+<meta property="og:image" content="https://planmytravelapp.com/book-amora.jpg">
+<meta name="robots" content="index, follow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#3B2A22;
+    --ink-soft:#6E5A4E;
+    --cream:#FFF8EF;
+    --card:#FFFFFF;
+    --dusk:#3A265C;        /* night sky on the covers */
+    --plum:#6B3F7E;
+    --rose:#C9466F;        /* hearts on the covers */
+    --rose-deep:#A83358;
+    --blush:#F8E6EC;
+    --gold:#B98A2E;        /* the script title */
+    --display:'Fraunces',Georgia,serif;
+    --body:'Nunito',system-ui,sans-serif;
+    --radius:20px;
+    --shadow:0 14px 34px rgba(58,38,92,.12),0 3px 10px rgba(59,42,34,.06);
+    --shadow-hover:0 22px 48px rgba(58,38,92,.20),0 6px 16px rgba(59,42,34,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:var(--body);color:var(--ink);line-height:1.6;
+    background:
+      radial-gradient(ellipse 70% 38% at 50% -6%, rgba(201,70,111,.14), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 100% 30%, rgba(58,38,92,.08), transparent 60%),
+      var(--cream);
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
+    padding:clamp(1rem,4vw,2rem) clamp(1rem,5vw,2rem) 3rem;
+  }
+  .sheet{max-width:1080px;margin:0 auto}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:6px}
+
+  .back{display:inline-block;font-weight:700;font-size:.92rem;color:var(--ink-soft);text-decoration:none;padding:.4rem 0}
+  .back:hover{color:var(--rose-deep)}
+
+  /* ---------- hero ---------- */
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;margin-top:1rem}
+  @media(max-width:820px){.hero{grid-template-columns:1fr}}
+  .byline{font-weight:700;color:var(--plum);font-size:1rem}
+  .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.02;color:var(--dusk);margin:.35rem 0 .9rem;letter-spacing:-.01em}
+  .lede{font-size:clamp(1.05rem,2.3vw,1.2rem);color:var(--ink-soft);max-width:34rem}
+  .welcome{margin-top:1.3rem;padding:1.1rem 1.3rem;border-left:4px solid var(--rose);background:var(--card);border-radius:0 14px 14px 0;box-shadow:var(--shadow);max-width:34rem}
+  .welcome p{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.08rem;line-height:1.55;color:var(--ink)}
+  .facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+  .facts span{font-weight:700;font-size:.85rem;color:var(--plum);background:var(--blush);border-radius:999px;padding:.35rem .85rem}
+  .hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .hero-art img{display:block;width:100%;height:auto}
+
+  /* ---------- series + language tabs ---------- */
+  .series{margin-top:clamp(2.5rem,6vw,3.75rem)}
+  .series-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem}
+  .series-head h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--dusk);line-height:1.1}
+  .series-head p{color:var(--ink-soft);font-size:.95rem;margin-top:.3rem}
+  .langs{display:inline-flex;background:var(--card);border-radius:999px;padding:.3rem;box-shadow:var(--shadow);gap:.2rem}
+  .langs button{font:inherit;font-weight:800;font-size:.92rem;border:0;background:transparent;color:var(--ink-soft);padding:.55rem 1.05rem;border-radius:999px;cursor:pointer;transition:background .2s ease,color .2s ease}
+  .langs button[aria-selected="true"]{background:var(--dusk);color:#fff}
+  .langs button:hover:not([aria-selected="true"]){color:var(--rose-deep)}
+
+  .books{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  @media(max-width:900px){.books{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.books{grid-template-columns:1fr}}
+  .book{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease}
+  .book:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+  .cover{background:linear-gradient(180deg,#2c1d47,#6b3f7e);padding:1.4rem 1.4rem 0;display:flex;justify-content:center}
+  .cover img{display:block;width:72%;max-width:240px;height:auto;border-radius:6px 6px 0 0;box-shadow:0 -6px 26px rgba(0,0,0,.35)}
+  .book-body{padding:1.2rem 1.3rem 1.35rem;display:flex;flex-direction:column;flex:1 1 auto}
+  .num{font-weight:800;font-size:.82rem;color:var(--gold)}
+  .book h3{font-family:var(--display);font-weight:700;font-size:1.32rem;line-height:1.2;color:var(--dusk);margin:.2rem 0 .2rem}
+  .sub{font-size:.88rem;color:var(--ink-soft);font-weight:600;margin-bottom:.7rem}
+  .hook{font-size:.95rem;color:var(--ink);flex:1 1 auto;margin-bottom:1rem}
+  .buy{display:flex;flex-wrap:wrap;gap:.5rem}
+  .buy a{display:inline-flex;align-items:center;gap:.4rem;font-weight:800;font-size:.88rem;text-decoration:none;padding:.6rem 1rem;border-radius:999px;transition:background .2s ease}
+  .buy a.eb{background:var(--rose);color:#fff}
+  .buy a.eb:hover{background:var(--rose-deep)}
+  .buy a.ab{background:var(--blush);color:var(--rose-deep)}
+  .buy a.ab:hover{background:#f1d3de}
+  .store{font-size:.8rem;color:var(--ink-soft);margin-top:.6rem}
+  [role="tabpanel"][hidden]{display:none}
+
+  /* ---------- about ---------- */
+  .about{margin-top:clamp(2.5rem,6vw,3.75rem);display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:start;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1.3rem,3vw,2rem)}
+  @media(max-width:600px){.about{grid-template-columns:1fr}}
+  .monogram{width:84px;height:84px;border-radius:50%;background:var(--dusk);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-style:italic;font-weight:600;font-size:2rem}
+  .about h2{font-family:var(--display);font-weight:700;font-size:1.5rem;color:var(--dusk);margin-bottom:.4rem}
+  .about p{color:var(--ink-soft);max-width:44rem}
+  .about p + p{margin-top:.6rem}
+
+  footer{margin-top:clamp(2.5rem,6vw,3.5rem);text-align:center;padding-top:1.4rem;border-top:2px solid var(--blush)}
+  footer p{font-size:.9rem;color:var(--ink-soft);line-height:1.9}
+  footer a{color:var(--rose-deep);font-weight:700;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <a class="back" href="./">← Holiday Publications</a>
+
+  <section class="hero" aria-labelledby="author-h">
+    <div>
+      <p class="byline">Sweet small-town romance</p>
+      <h1 id="author-h">Amora Hartley</h1>
+      <p class="lede">Cozy love stories with real kisses and nothing explicit, the kind you can finish over a cup of tea. Every book is a collection of five standalone stories, with one couple's love story running through all three.</p>
+      <div class="welcome">
+        <p>Welcome to Wren Harbor, Maine, where the lighthouse never sleeps, the coffee is always hot, and one little bookshop wraps its books in brown paper with three words on the front. No returns. Unless you fall in love.</p>
+      </div>
+      <div class="facts" aria-label="At a glance">
+        <span>3 books</span><span>Ebook &amp; audiobook</span><span>English · Español · Deutsch</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="book-amora.jpg" alt="The three Wren Harbor Sweet Romance covers: Hearts of Wren Harbor, Second Chances in Wren Harbor and Forever in Wren Harbor" width="1200" height="900">
+    </div>
+  </section>
+
+  <section class="series" aria-labelledby="series-h">
+    <div class="series-head">
+      <div>
+        <h2 id="series-h">The Wren Harbor series</h2>
+        <p>Read them in order to follow Hazel and Theo from one Christmas to the next.</p>
+      </div>
+      <div class="langs" role="tablist" aria-label="Choose a language">
+        <button role="tab" id="t-en" aria-controls="p-en" aria-selected="true">English</button>
+        <button role="tab" id="t-es" aria-controls="p-es" aria-selected="false" tabindex="-1" lang="es">Español</button>
+        <button role="tab" id="t-de" aria-controls="p-de" aria-selected="false" tabindex="-1" lang="de">Deutsch</button>
+      </div>
+    </div>
+
+    <!-- English -->
+    <div role="tabpanel" id="p-en" aria-labelledby="t-en" tabindex="0">
+      <div class="books">
+        <article class="book">
+          <div class="cover"><img src="wren-en-1.jpg" alt="Hearts of Wren Harbor cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 1</span>
+            <h3>Hearts of Wren Harbor</h3>
+            <p class="sub">A Sweet Romance Short Story Collection</p>
+            <p class="hook">Hazel Quinn inherits her grandmother's bookshop and plans to sell it by Christmas. Then she meets Theo, the quiet boatbuilder who kept the stove lit after her grandmother died.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=5Y05EgAAQBAJ" target="_blank" rel="noopener">Ebook</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAmwzmDDM" target="_blank" rel="noopener">Audiobook</a>
+            </div>
+            <p class="store">On Google Play</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="wren-en-2.jpg" alt="Second Chances in Wren Harbor cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 2</span>
+            <h3>Second Chances in Wren Harbor</h3>
+            <p class="sub">A Sweet Romance Short Story Collection</p>
+            <p class="hook">It's spring, and Hazel never left. A letter from 1968 that was never sent, a summer of rowboats and kisses in the boathouse, and a job offer that could take her away for good.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=B445EgAAQBAJ" target="_blank" rel="noopener">Ebook</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAmg0vDfM" target="_blank" rel="noopener">Audiobook</a>
+            </div>
+            <p class="store">On Google Play</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="wren-en-3.jpg" alt="Forever in Wren Harbor cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 3</span>
+            <h3>Forever in Wren Harbor</h3>
+            <p class="sub">A Sweet Christmas Romance Short Story Collection</p>
+            <p class="hook">A blizzard on Christmas Eve, a path of lanterns across the harbor, and finally a question asked the right way. The series finale.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=G445EgAAQBAJ" target="_blank" rel="noopener">Ebook</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAmg2vDXM" target="_blank" rel="noopener">Audiobook</a>
+            </div>
+            <p class="store">On Google Play</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Spanish -->
+    <div role="tabpanel" id="p-es" aria-labelledby="t-es" tabindex="0" lang="es" hidden>
+      <div class="books">
+        <article class="book">
+          <div class="cover"><img src="wren-es-1.jpg" alt="Portada de Corazones de Wren Harbor" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 1</span>
+            <h3>Corazones de Wren Harbor</h3>
+            <p class="sub">Una colección de relatos de romance dulce</p>
+            <p class="hook">Cuando Hazel Quinn hereda la librería de su abuela, tiene un solo plan: venderla antes de Navidad. Entonces conoce a Theo Marsh, el callado constructor de botes.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=9L05EgAAQBAJ" target="_blank" rel="noopener">Ebook</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAm4wWjMM" target="_blank" rel="noopener">Audiolibro</a>
+            </div>
+            <p class="store">En Google Play</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="wren-es-2.jpg" alt="Portada de Segundas oportunidades en Wren Harbor" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 2</span>
+            <h3>Segundas oportunidades en Wren Harbor</h3>
+            <p class="sub">Una colección de relatos de romance dulce</p>
+            <p class="hook">Es primavera en Wren Harbor, y Hazel Quinn nunca se fue. Una carta de 1968 que nunca se envió, botes de remos, besos en el cobertizo y una oferta de trabajo soñada.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=BcA5EgAAQBAJ" target="_blank" rel="noopener">Ebook</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAmk2zTWM" target="_blank" rel="noopener">Audiolibro</a>
+            </div>
+            <p class="store">En Google Play</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="wren-es-3.jpg" alt="Portada de Para siempre en Wren Harbor" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 3</span>
+            <h3>Para siempre en Wren Harbor</h3>
+            <p class="sub">Una colección de relatos de romance navideño</p>
+            <p class="hook">Una ventisca en Nochebuena, un camino de faroles a través del puerto y, por fin, una pregunta hecha como se debe. El gran final de la serie.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=R8E5EgAAQBAJ" target="_blank" rel="noopener">Ebook</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAmkzzTCM" target="_blank" rel="noopener">Audiolibro</a>
+            </div>
+            <p class="store">En Google Play</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- German -->
+    <div role="tabpanel" id="p-de" aria-labelledby="t-de" tabindex="0" lang="de" hidden>
+      <div class="books">
+        <article class="book">
+          <div class="cover"><img src="wren-de-1.jpg" alt="Cover von Herzen in Wren Harbor" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 1</span>
+            <h3>Herzen in Wren Harbor</h3>
+            <p class="sub">Eine Sammlung süßer Liebesgeschichten</p>
+            <p class="hook">Als Hazel Quinn die Buchhandlung ihrer Großmutter erbt, hat sie nur einen Plan: bis Weihnachten verkaufen. Dann lernt sie Theo Marsh kennen, den stillen Bootsbauer.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=LL45EgAAQBAJ" target="_blank" rel="noopener">E-Book</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAmE2FTVM" target="_blank" rel="noopener">Hörbuch</a>
+            </div>
+            <p class="store">Bei Google Play</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="wren-de-2.jpg" alt="Cover von Zweite Chancen in Wren Harbor" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 2</span>
+            <h3>Zweite Chancen in Wren Harbor</h3>
+            <p class="sub">Eine Sammlung süßer Liebesgeschichten</p>
+            <p class="hook">Es ist Frühling in Wren Harbor, und Hazel Quinn ist geblieben. Ein Brief aus dem Jahr 1968, der nie abgeschickt wurde, Ruderboote, Küsse im Bootshaus und ein Traumjobangebot.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=R8A5EgAAQBAJ" target="_blank" rel="noopener">E-Book</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAmkxzTKM" target="_blank" rel="noopener">Hörbuch</a>
+            </div>
+            <p class="store">Bei Google Play</p>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="wren-de-3.jpg" alt="Cover von Für immer in Wren Harbor" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 3</span>
+            <h3>Für immer in Wren Harbor</h3>
+            <p class="sub">Süße weihnachtliche Liebesgeschichten</p>
+            <p class="hook">Ein Schneesturm an Heiligabend, ein Weg aus Laternen quer über den Hafen und endlich eine Frage, die richtig gestellt wird. Das große Finale der Reihe.</p>
+            <div class="buy">
+              <a class="eb" href="https://play.google.com/store/books/details?id=k8E5EgAAQBAJ" target="_blank" rel="noopener">E-Book</a>
+              <a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAEAm4xWjIM" target="_blank" rel="noopener">Hörbuch</a>
+            </div>
+            <p class="store">Bei Google Play</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" aria-labelledby="about-h">
+    <div class="monogram" aria-hidden="true">AH</div>
+    <div>
+      <h2 id="about-h">About Amora</h2>
+      <p>Amora Hartley writes sweet small-town love stories about second chances, found family, and the kind of people who leave a light on for you. She believes in long walks by the water, a good cup of chai, and the idea that it's never, ever too late.</p>
+      <p>The Wren Harbor Sweet Romance series is her debut.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>An imprint of <a href="./">Holiday Publications</a><br>
+    Say hello — <a href="mailto:publicationsholiday@gmail.com">publicationsholiday@gmail.com</a></p>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.langs [role="tab"]'));
+  function select(tab,focus){
+    tabs.forEach(function(t){
+      var on=t===tab;
+      t.setAttribute('aria-selected',on?'true':'false');
+      t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+    });
+    if(focus) tab.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){
+      select(t);
+      history.replaceState(null,'','#'+t.id.slice(2));
+    });
+    t.addEventListener('keydown',function(e){
+      var n=null;
+      if(e.key==='ArrowRight') n=tabs[(i+1)%tabs.length];
+      if(e.key==='ArrowLeft') n=tabs[(i-1+tabs.length)%tabs.length];
+      if(e.key==='Home') n=tabs[0];
+      if(e.key==='End') n=tabs[tabs.length-1];
+      if(n){e.preventDefault();select(n,true);}
+    });
+  });
+  // open Spanish or German straight away from a link like amora-hartley.html#es
+  var h=(location.hash||'').slice(1);
+  var start=document.getElementById('t-'+h);
+  if(start) select(start);
+})();
+</script>
+</body>
+</html>
