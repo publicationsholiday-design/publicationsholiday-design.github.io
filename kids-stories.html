@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inspiring Short Stories for Kids 8-12 by Amora Hartley | Holiday Publications</title>
+<meta name="description" content="Amazing Girls by Amora Hartley: inspiring short story collections for girls ages 8 to 12, with a lesson and a talk-about-it question after every story. Ebooks and audiobooks on Google Play and Apple Books.">
+<link rel="canonical" href="https://planmytravelapp.com/kids-stories.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inspiring Short Stories for Kids 8-12 by Amora Hartley">
+<meta property="og:description" content="Brave, kind, curious and strong: gentle short stories for kids ages 8 to 12, as ebooks and audiobooks.">
+<meta property="og:image" content="https://planmytravelapp.com/kids-books.jpg">
+<meta name="robots" content="index, follow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#2F2340;
+    --ink-soft:#5E5470;
+    --cream:#FFF6E9;
+    --card:#FFFFFF;
+    --plum:#5B2A6E;        /* title outline on the covers */
+    --coral:#F26B5B;       /* ribbon on the covers */
+    --coral-deep:#D94E3E;
+    --sun:#FFC93C;         /* BOOK N badge */
+    --sky:#5BB8E8;
+    --leaf:#6CC070;
+    --peach:#FFE7DD;
+    --display:'Fraunces',Georgia,serif;
+    --body:'Nunito',system-ui,sans-serif;
+    --radius:20px;
+    --shadow:0 14px 34px rgba(91,42,110,.12),0 3px 10px rgba(47,35,64,.06);
+    --shadow-hover:0 22px 48px rgba(91,42,110,.20),0 6px 16px rgba(47,35,64,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:var(--body);color:var(--ink);line-height:1.6;
+    background:
+      radial-gradient(ellipse 70% 38% at 50% -6%, rgba(255,201,60,.22), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 100% 30%, rgba(91,184,232,.14), transparent 60%),
+      radial-gradient(ellipse 45% 35% at 0% 70%, rgba(242,107,91,.10), transparent 60%),
+      var(--cream);
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
+    padding:clamp(1rem,4vw,2rem) clamp(1rem,5vw,2rem) 3rem;
+  }
+  .sheet{max-width:1080px;margin:0 auto}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:6px}
+
+  .back{display:inline-block;font-weight:700;font-size:.92rem;color:var(--ink-soft);text-decoration:none;padding:.4rem 0}
+  .back:hover{color:var(--coral-deep)}
+
+  /* ---------- hero ---------- */
+  .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;margin-top:1rem}
+  @media(max-width:820px){.hero{grid-template-columns:1fr}}
+  .byline{font-weight:800;color:var(--coral-deep);font-size:1rem}
+  .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.3rem,6vw,3.9rem);line-height:1.05;color:var(--plum);margin:.35rem 0 .9rem;letter-spacing:-.01em}
+  .lede{font-size:clamp(1.05rem,2.3vw,1.2rem);color:var(--ink-soft);max-width:34rem}
+  .facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+  .facts span{font-weight:800;font-size:.85rem;color:var(--plum);background:#fff;border:2px solid var(--sun);border-radius:999px;padding:.32rem .85rem}
+  .hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .hero-art img{display:block;width:100%;height:auto}
+
+  /* ---------- series ---------- */
+  .series{margin-top:clamp(2.5rem,6vw,3.75rem)}
+  .series-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem}
+  .series-head h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4vw,2.2rem);color:var(--plum);line-height:1.1}
+  .series-head p{color:var(--ink-soft);font-size:.98rem;margin-top:.3rem;max-width:44rem}
+  /* language tabs (added when Spanish / German editions exist) */
+  .langs{display:inline-flex;background:var(--card);border-radius:999px;padding:.3rem;box-shadow:var(--shadow);gap:.2rem}
+  .langs button{font:inherit;font-weight:800;font-size:.92rem;border:0;background:transparent;color:var(--ink-soft);padding:.55rem 1.05rem;border-radius:999px;cursor:pointer;transition:background .2s ease,color .2s ease}
+  .langs button[aria-selected="true"]{background:var(--plum);color:#fff}
+  [role="tabpanel"][hidden]{display:none}
+
+  .books{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  @media(max-width:900px){.books{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.books{grid-template-columns:1fr}}
+  .book{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease}
+  .book:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+  .cover{background:linear-gradient(180deg,#FFE9A8,#FFD3C8);padding:1.4rem 1.4rem 0;display:flex;justify-content:center}
+  .cover img{display:block;width:72%;max-width:240px;height:auto;border-radius:6px 6px 0 0;box-shadow:0 -6px 26px rgba(91,42,110,.30)}
+  .book-body{padding:1.2rem 1.3rem 1.35rem;display:flex;flex-direction:column;flex:1 1 auto}
+  .num{font-weight:800;font-size:.82rem;color:var(--coral-deep)}
+  .book h3{font-family:var(--display);font-weight:700;font-size:1.36rem;line-height:1.2;color:var(--plum);margin:.2rem 0 .2rem}
+  .sub{font-size:.88rem;color:var(--ink-soft);font-weight:600;margin-bottom:.5rem}
+  .meta{font-size:.8rem;font-weight:800;color:var(--ink-soft);margin-bottom:.7rem}
+  .hook{font-size:.95rem;color:var(--ink);flex:1 1 auto;margin-bottom:1rem}
+  .sale{font-size:.85rem;font-weight:800;color:#fff;background:var(--coral);border-radius:10px;padding:.35rem .7rem;margin-bottom:.8rem;align-self:flex-start}
+  .buy{display:flex;flex-direction:column;gap:.35rem}
+  .fmt{font-weight:800;font-size:.8rem;color:var(--ink-soft)}
+  .buy-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.35rem}
+  .buy a{display:inline-flex;align-items:center;font-weight:800;font-size:.82rem;text-decoration:none;padding:.45rem .8rem;border-radius:999px;transition:background .2s ease}
+  .buy a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+  .buy a.eb{background:var(--plum);color:#fff}
+  .buy a.eb:hover{background:#45205a}
+  .buy a.ab{background:var(--peach);color:var(--coral-deep)}
+  .buy a.ab:hover{background:#ffd6c6}
+  .buy .soon{display:inline-flex;align-items:center;font-weight:700;font-size:.82rem;padding:.45rem .8rem;border-radius:999px;border:1.5px dashed #e6c9bd;color:var(--ink-soft)}
+  .next{margin-top:1.4rem;text-align:center;font-weight:700;color:var(--ink-soft)}
+  .next b{color:var(--plum)}
+
+  /* ---------- for parents ---------- */
+  .parents{margin-top:clamp(2.5rem,6vw,3.75rem);background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(1.3rem,3vw,2rem)}
+  .parents h2{font-family:var(--display);font-weight:700;font-size:1.6rem;color:var(--plum);margin-bottom:.8rem}
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  @media(max-width:820px){.cols{grid-template-columns:1fr}}
+  .cols h3{font-weight:800;font-size:1rem;color:var(--coral-deep);margin-bottom:.3rem}
+  .cols p{color:var(--ink-soft);font-size:.95rem}
+
+  footer{margin-top:clamp(2.5rem,6vw,3.5rem);text-align:center;padding-top:1.4rem;border-top:2px solid #F3DCCB}
+  footer p{font-size:.9rem;color:var(--ink-soft);line-height:1.9}
+  footer a{color:var(--coral-deep);font-weight:700;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}.book:hover{transform:none}}
+  .jump{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+  .jump a{font-weight:800;font-size:.9rem;text-decoration:none;color:#fff;background:var(--coral);padding:.6rem 1.1rem;border-radius:999px}
+  .jump a:hover{background:var(--coral-deep)}
+  .series{scroll-margin-top:1rem}
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <a class="back" href="./">← Holiday Publications</a>
+
+  <section class="hero" aria-labelledby="kids-h">
+    <div>
+      <p class="byline">Kids' stories by Amora Hartley</p>
+      <h1 id="kids-h">Inspiring short stories for kids 8&#8209;12</h1>
+      <p class="lede">Gentle, funny stories about everyday kids who are brave, kind, curious and strong. Every book has twelve short stories, and every story ends with a one-line lesson and a question to talk about together.</p>
+      <div class="facts" aria-label="At a glance">
+        <span>Ages 8-12</span><span>Ebook &amp; audiobook</span><span>12 stories per book</span><span>Safe and kind</span>
+      </div>
+      <nav class="jump" aria-label="The two series">
+        <a href="#amazing-girls">Amazing Girls</a>
+        <a href="#inspiring-stories">Inspiring Short Stories for Kids</a>
+        <a href="#es" lang="es">En español</a>
+        <a href="#de" lang="de">Auf Deutsch</a>
+      </nav>
+    </div>
+    <div class="hero-art">
+      <img src="kids-books.jpg" alt="The Amazing Girls books by Amora Hartley, fanned out" width="1200" height="900">
+    </div>
+  </section>
+
+  <section class="series" id="amazing-girls" aria-labelledby="ag-h">
+    <div class="series-head">
+      <div>
+        <h2 id="ag-h">Amazing Girls</h2>
+        <p>Short story collections for girls ages 8 to 12, one theme per book. Twelve new girls in every book, from many countries and backgrounds. Read them in any order.</p>
+      </div>
+    </div>
+
+    <div class="langs" role="tablist" aria-label="Amazing Girls: language"><button type="button" role="tab" id="t-ag-en" aria-controls="ag-en" aria-selected="true" data-lang="en">English</button><button type="button" role="tab" id="t-ag-es" aria-controls="ag-es" aria-selected="false" data-lang="es">Español</button><button type="button" role="tab" id="t-ag-de" aria-controls="ag-de" aria-selected="false" data-lang="de">Deutsch</button></div>
+    <div role="tabpanel" id="ag-en" aria-label="English">
+      <div class="books">
+        <article class="book">
+          <div class="cover"><img src="kids-ag-en-1.jpg" alt="Brave Girls cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 1</span>
+            <h3>Brave Girls</h3>
+            <p class="sub">Inspiring Short Stories for Amazing Girls Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">Twelve girls feel scared and do the brave thing anyway: they speak up, try something new, and sometimes say sorry, which can be the bravest thing of all.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=zO08EgAAQBAJ" target="_blank" rel="noopener">Google Play</a><a class="eb" href="https://books.apple.com/book/id6846083763" target="_blank" rel="noopener">Apple Books</a><a class="eb" href="https://www.kobo.com/us/en/ebook/brave-girls-2" target="_blank" rel="noopener">Kobo</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmkG3Q2M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-ag-en-2.jpg" alt="Kind Girls cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 2</span>
+            <h3>Kind Girls</h3>
+            <p class="sub">Inspiring Short Stories for Amazing Girls Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">Twelve stories about kindness and friendship: making someone feel welcome, sticking up for a friend, and the small kind things that change a whole day.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=Bfk8EgAAQBAJ" target="_blank" rel="noopener">Google Play</a><a class="eb" href="https://www.kobo.com/us/en/ebook/kind-girls" target="_blank" rel="noopener">Kobo</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm0G6Q2M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-ag-en-3.jpg" alt="Big Dreamers cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 3</span>
+            <h3>Big Dreamers</h3>
+            <p class="sub">Inspiring Short Stories for Amazing Girls Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">Big dreams don't come true in a day. Twelve girls chase big goals, from kites and planes to a book of their own, one try at a time.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=y_88EgAAQBAJ" target="_blank" rel="noopener">Google Play</a><a class="eb" href="https://www.kobo.com/us/en/ebook/big-dreamers" target="_blank" rel="noopener">Kobo</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmMHRwwM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-ag-en-4.jpg" alt="Curious Girls cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 4</span>
+            <h3>Curious Girls</h3>
+            <p class="sub">Inspiring Short Stories for Amazing Girls Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">Every big discovery starts with a small question. Fossils, robots, pond water and stars: twelve girls who ask, look closely and test their ideas.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=Zwg9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmcAkwvM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-ag-en-5.jpg" alt="Strong Girls cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 5</span>
+            <h3>Strong Girls</h3>
+            <p class="sub">Inspiring Short Stories for Amazing Girls Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">Running, swimming, surfing and goalkeeping: twelve girls learn that real strength is what you do after you fall down.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=tAg9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmsEDw9M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-ag-en-6.jpg" alt="Christmas Wishes cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 6</span>
+            <h3>Christmas Wishes</h3>
+            <p class="sub">Inspiring Short Stories for Amazing Girls Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">Secret Santa, a gingerbread village that falls down and a star lantern in the rain: twelve girls from twelve countries find out that the best part of Christmas is giving.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=EDg9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmqB_oqM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="next">All six Amazing Girls books are out, also in Spanish and German. For boys and girls, see the new series below.</p>
+    </div>
+    <div role="tabpanel" id="ag-es" aria-label="Español" lang="es" hidden>
+      <div class="books">
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-ag-es-1.jpg" alt="portada de Niñas valientes" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 1</span>
+            <h3>Niñas valientes</h3>
+            <p class="sub">Cuentos inspiradores para niñas increíbles de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Ser valiente no significa no tener miedo nunca. Significa sentir las mariposas en la panza e intentarlo de todos modos.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=FMk9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmOFZ44M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-ag-es-2.jpg" alt="portada de Niñas bondadosas" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 2</span>
+            <h3>Niñas bondadosas</h3>
+            <p class="sub">Cuentos inspiradores para niñas increíbles de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Ser bondadosa no siempre significa hacer algo grande. A veces significa darte cuenta de quién necesita una amiga, y tener el valor de decir hola.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=Z8k9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmuFD45M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-ag-es-3.jpg" alt="portada de Grandes soñadoras" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 3</span>
+            <h3>Grandes soñadoras</h3>
+            <p class="sub">Cuentos inspiradores para niñas increíbles de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Los grandes sueños no se cumplen en un día. Se cumplen un intento a la vez, sobre todo con los intentos que salen mal.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=mck9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2EGY9M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-ag-es-4.jpg" alt="portada de Niñas curiosas" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 4</span>
+            <h3>Niñas curiosas</h3>
+            <p class="sub">Cuentos inspiradores para niñas increíbles de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Todo gran descubrimiento empieza con una pequeña pregunta. ¿Por qué el cielo es azul? ¿Quién se está comiendo los jitomates? ¿Qué vive en una sola gota de agua de estanque?</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=B8o9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2HuYzM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-ag-es-5.jpg" alt="portada de Niñas fuertes" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 5</span>
+            <h3>Niñas fuertes</h3>
+            <p class="sub">Cuentos inspiradores para niñas increíbles de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Ser fuerte no se trata solo de músculos. A veces significa caerse, y volver a levantarse.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=Nco9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2EmY_M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-ag-es-6.jpg" alt="portada de Deseos de Navidad" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 6</span>
+            <h3>Deseos de Navidad</h3>
+            <p class="sub">Cuentos inspiradores para niñas increíbles de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Los mejores deseos de Navidad no son los que pedimos para nosotras.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=08o9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2BmYrM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="next">Los seis libros ya están disponibles en español, como libro electrónico y audiolibro.</p>
+    </div>
+    <div role="tabpanel" id="ag-de" aria-label="Deutsch" lang="de" hidden>
+      <div class="books">
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-ag-de-1.jpg" alt="Cover von Mutige Mädchen" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 1</span>
+            <h3>Mutige Mädchen</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für großartige Mädchen von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Mutig sein heißt nicht, nie Angst zu haben. Es heißt, die Schmetterlinge im Bauch zu spüren und es trotzdem zu versuchen.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=q8w9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmuBz4qM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-ag-de-2.jpg" alt="Cover von Herzensgute Mädchen" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 2</span>
+            <h3>Herzensgute Mädchen</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für großartige Mädchen von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Freundlich sein heißt nicht immer, etwas Großes zu tun. Manchmal heißt es, zu bemerken, wer eine Freundin braucht, und mutig genug zu sein, Hallo zu sagen.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=ks09EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmuGP41M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-ag-de-3.jpg" alt="Cover von Große Träumerinnen" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 3</span>
+            <h3>Große Träumerinnen</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für großartige Mädchen von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Große Träume werden nicht an einem Tag wahr. Sie werden Versuch für Versuch wahr, vor allem durch die Versuche, die schiefgehen.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=1M49EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmuBP4pM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-ag-de-4.jpg" alt="Cover von Neugierige Mädchen" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 4</span>
+            <h3>Neugierige Mädchen</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für großartige Mädchen von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Jede große Entdeckung fängt mit einer kleinen Frage an. Warum ist der Himmel blau? Wer isst die Tomaten? Was lebt in einem einzigen Tropfen Teichwasser?</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=KM89EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmeEw4-M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-ag-de-5.jpg" alt="Cover von Starke Mädchen" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 5</span>
+            <h3>Starke Mädchen</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für großartige Mädchen von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Stark sein hat nicht nur mit Muskeln zu tun. Manchmal heißt es, hinzufallen und wieder aufzustehen.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=ds89EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmuHz4yM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-ag-de-6.jpg" alt="Cover von Weihnachtswünsche" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 6</span>
+            <h3>Weihnachtswünsche</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für großartige Mädchen von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Die schönsten Weihnachtswünsche sind nicht die, die wir für uns selbst haben.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=xdA9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2F-Y6M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="next">Alle sechs Bände gibt es jetzt auf Deutsch, als E-Book und Hörbuch.</p>
+    </div>
+  </section>
+
+  <section class="series" id="inspiring-stories" aria-labelledby="is-h">
+    <div class="series-head">
+      <div>
+        <h2 id="is-h">Inspiring Short Stories for Kids</h2>
+        <p>Short story collections for boys and girls ages 8 to 12, one big value per book. Six boys and six girls in every book, from many countries and backgrounds. Read them in any order.</p>
+      </div>
+    </div>
+    <div class="langs" role="tablist" aria-label="Inspiring Short Stories for Kids: language"><button type="button" role="tab" id="t-is-en" aria-controls="is-en" aria-selected="true" data-lang="en">English</button><button type="button" role="tab" id="t-is-es" aria-controls="is-es" aria-selected="false" data-lang="es">Español</button><button type="button" role="tab" id="t-is-de" aria-controls="is-de" aria-selected="false" data-lang="de">Deutsch</button></div>
+    <div role="tabpanel" id="is-en" aria-label="English">
+      <div class="books">
+        <article class="book">
+          <div class="cover"><img src="kids-is-en-1.jpg" alt="Honest Kids cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 1</span>
+            <h3>Honest Kids</h3>
+            <p class="sub">Inspiring Short Stories for Kids Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">A broken greenhouse, a lost class hamster and a wallet full of money: twelve kids make one honest choice when nobody would ever know.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=gDg9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmKHtozM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-is-en-2.jpg" alt="Better Together cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 2</span>
+            <h3>Better Together</h3>
+            <p class="sub">Inspiring Short Stories for Kids Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">A sandcastle racing the tide, a wall that needs a mural and a snow fort too big for one: twelve kids find out the best way to do a big job is together.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=mkE9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmqEzo-M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-is-en-3.jpg" alt="Thankful Hearts cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 3</span>
+            <h3>Thankful Hearts</h3>
+            <p class="sub">Inspiring Short Stories for Kids Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">A gratitude jar in a tiny flat, three days without power and a thank-you to the bus driver every morning: twelve kids learn to notice how much they already have.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=1EM9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmqEno_M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-is-en-4.jpg" alt="Confident Kids cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 4</span>
+            <h3>Confident Kids</h3>
+            <p class="sub">Inspiring Short Stories for Kids Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">A new accent at a new school, a first speech and a dance class full of girls: twelve kids find out that who they are is already good enough.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=HUk9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmKBVooM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-is-en-5.jpg" alt="Count on Me cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 5</span>
+            <h3>Count on Me</h3>
+            <p class="sub">Inspiring Short Stories for Kids Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">A snowy paper round, two orphan lambs and a promise to walk the dog next door: twelve kids learn what it means to be someone people can count on.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=EnI9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmaCoonM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover"><img src="kids-is-en-6.jpg" alt="Big Feelings cover" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Book 6</span>
+            <h3>Big Feelings</h3>
+            <p class="sub">Inspiring Short Stories for Kids Ages 8-12</p>
+            <p class="meta">Ages 8-12 · Audiobook about 1.5-2 hours</p>
+            <p class="hook">Worries that come out at night, a temper like a volcano and stage fright at the big concert: twelve kids learn that every feeling is okay, and what to do with it.</p>
+            <div class="buy">
+              <p class="fmt">Ebook</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=58I9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiobook</p>
+              <div class="buy-row"><span class="soon">Coming soon</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="next">The whole series of six books is out now, also in Spanish and German.</p>
+    </div>
+    <div role="tabpanel" id="is-es" aria-label="Español" lang="es" hidden>
+      <div class="books">
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-is-es-1.jpg" alt="portada de Niños honestos" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 1</span>
+            <h3>Niños honestos</h3>
+            <p class="sub">Cuentos inspiradores para niños de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Decir la verdad no siempre es fácil. A veces cuesta una estrella dorada, una medalla de carrera o todos tus ahorros. Estos niños la dicen de todos modos.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=4ck9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2DmYjM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-is-es-2.jpg" alt="portada de Mejor juntos" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 2</span>
+            <h3>Mejor juntos</h3>
+            <p class="sub">Cuentos inspiradores para niños de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Algunas cosas son demasiado grandes para hacerlas tú solo. Un castillo de arena que compite contra la marea. Una pared que necesita un mural. Un campo de heno con una tormenta en camino. Estos niños descubren que la mejor manera de hacer un trabajo grande es hacerlo juntos.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=OMs9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmOGF41M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-is-es-3.jpg" alt="portada de Corazones agradecidos" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 3</span>
+            <h3>Corazones agradecidos</h3>
+            <p class="sub">Cuentos inspiradores para niños de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Algunas de las mejores cosas de la vida son fáciles de pasar por alto: un camión calientito en una mañana nevada, un plato de fideos, un amigo que llega en plena lluvia. Estos niños aprenden a fijarse en ellas, y a dar las gracias.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=hss9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2GWY0M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-is-es-4.jpg" alt="portada de Niños con confianza" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 4</span>
+            <h3>Niños con confianza</h3>
+            <p class="sub">Cuentos inspiradores para niños de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Creer en ti no significa no ponerte nunca nervioso. Significa sentirte orgulloso de quien eres, aunque seas diferente, aunque te puedas equivocar.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=sMs9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmOAl4vM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-is-es-5.jpg" alt="portada de Cuenta conmigo" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 5</span>
+            <h3>Cuenta conmigo</h3>
+            <p class="sub">Cuentos inspiradores para niños de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Ser alguien con quien la gente puede contar no siempre es fácil. Significa llegar aunque esté nevando, cumplir tus promesas aunque salga algo más divertido y reconocerlo cuando te equivocas.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=Asw9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECm2A-YuM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="es">
+          <div class="cover"><img src="kids-is-es-6.jpg" alt="portada de Grandes emociones" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Libro 6</span>
+            <h3>Grandes emociones</h3>
+            <p class="sub">Cuentos inspiradores para niños de 8 a 12 años</p>
+            <p class="meta">Edades 8-12 · Audiolibro de 1,5 a 2 horas aprox.</p>
+            <p class="hook">Todos tenemos emociones grandes. Preocupaciones que salen de noche. Enojo que hierve como un volcán. Mariposas en la panza antes de un día importante, y tristeza cuando alguien que queremos se tiene que ir.</p>
+            <div class="buy">
+              <p class="fmt">Libro electrónico</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=Nsw9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Audiolibro</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmuCP4lM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="next">Los seis libros ya están disponibles en español, como libro electrónico y audiolibro.</p>
+    </div>
+    <div role="tabpanel" id="is-de" aria-label="Deutsch" lang="de" hidden>
+      <div class="books">
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-is-de-1.jpg" alt="Cover von Ehrliche Kinder" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 1</span>
+            <h3>Ehrliche Kinder</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für Kinder von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Die Wahrheit zu sagen ist nicht immer leicht. Manchmal kostet sie einen goldenen Stern, eine Medaille oder das ganze Ersparte. Diese Kinder sagen sie trotzdem.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=29E9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmeHw4yM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-is-de-2.jpg" alt="Cover von Gemeinsam stärker" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 2</span>
+            <h3>Gemeinsam stärker</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für Kinder von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Manche Dinge sind einfach zu groß, um sie allein zu schaffen. Eine Sandburg im Wettlauf mit der Flut. Eine Wand, die ein Wandbild braucht. Ein Heufeld, während ein Sturm aufzieht. Diese Kinder finden heraus, dass man eine große Aufgabe am besten gemeinsam schafft.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=UtQ9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmOGV40M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-is-de-3.jpg" alt="Cover von Dankbare Herzen" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 3</span>
+            <h3>Dankbare Herzen</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für Kinder von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Manche der schönsten Dinge im Leben übersieht man leicht: einen warmen Bus an einem verschneiten Morgen, einen Teller Nudeln, einen Freund, der mitten im Sturm vor der Tür steht. Diese Kinder lernen, sie zu bemerken und Danke zu sagen.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=qtQ9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmuGv43M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-is-de-4.jpg" alt="Cover von Selbstbewusste Kinder" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 4</span>
+            <h3>Selbstbewusste Kinder</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für Kinder von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">An sich selbst zu glauben heißt nicht, nie nervös zu sein. Es heißt, stolz darauf zu sein, wer man ist, auch wenn man anders ist, auch wenn man Fehler machen könnte.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=6tQ9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmeFI45M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-is-de-5.jpg" alt="Cover von Auf mich ist Verlass" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 5</span>
+            <h3>Auf mich ist Verlass</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für Kinder von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Ein Mensch zu sein, auf den man sich verlassen kann, ist nicht immer leicht. Es heißt, zu kommen, auch wenn es schneit, Versprechen zu halten, auch wenn etwas Lustigeres dazwischenkommt, und es zuzugeben, wenn man etwas falsch gemacht hat.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=MNU9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmeHI4xM" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="book" lang="de">
+          <div class="cover"><img src="kids-is-de-6.jpg" alt="Cover von Große Gefühle" width="480" height="720" loading="lazy"></div>
+          <div class="book-body">
+            <span class="num">Band 6</span>
+            <h3>Große Gefühle</h3>
+            <p class="sub">Inspirierende Kurzgeschichten für Kinder von 8 bis 12 Jahren</p>
+            <p class="meta">8-12 Jahre · Hörbuch ca. 1,5-2 Stunden</p>
+            <p class="hook">Jeder hat große Gefühle. Sorgen, die nachts kommen. Wut, die hochblubbert wie ein Vulkan. Schmetterlinge im Bauch vor einem großen Tag und Traurigkeit, wenn jemand, den wir lieben, gehen muss.</p>
+            <div class="buy">
+              <p class="fmt">E-Book</p>
+              <div class="buy-row"><a class="eb" href="https://play.google.com/store/books/details?id=dtU9EgAAQBAJ" target="_blank" rel="noopener">Google Play</a></div>
+              <p class="fmt">Hörbuch</p>
+              <div class="buy-row"><a class="ab" href="https://play.google.com/store/audiobooks/details?id=AQAAAECmOF146M" target="_blank" rel="noopener">Google Play</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="next">Alle sechs Bände gibt es jetzt auf Deutsch, als E-Book und Hörbuch.</p>
+    </div>
+  </section>
+
+  <section class="parents" aria-labelledby="parents-h">
+    <h2 id="parents-h">For parents, grandparents and teachers</h2>
+    <div class="cols">
+      <div>
+        <h3>What's inside</h3>
+        <p>Twelve original short stories per book, about 1,400 words each. Every story ends with a one-line Lesson and a Talk about it question with no wrong answers, for bedtime, car rides and classrooms.</p>
+      </div>
+      <div>
+        <h3>Safe and kind</h3>
+        <p>Everyday settings like school, home, sport and family visits. Nothing scary, no romance, no brand names, gentle humor, and kids from many countries and backgrounds.</p>
+      </div>
+      <div>
+        <h3>How to listen or read</h3>
+        <p>Ebooks on Google Play, Apple Books and Kobo. Audiobooks on Google Play, and through many audiobook stores and libraries. Ask your library for the audiobook too.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Kids' books by Amora Hartley, from <a href="./">Holiday Publications</a><br>
+    Say hello — <a href="mailto:publicationsholiday@gmail.com">publicationsholiday@gmail.com</a></p>
+  </footer>
+
+</main>
+<script>
+(function(){
+  function show(lc){
+    document.querySelectorAll('.langs').forEach(function(list){
+      list.querySelectorAll('[role="tab"]').forEach(function(b){
+        var on=b.getAttribute('data-lang')===lc;
+        b.setAttribute('aria-selected',on?'true':'false');
+        var p=document.getElementById(b.getAttribute('aria-controls'));
+        if(p){p.hidden=!on;}
+      });
+    });
+  }
+  document.querySelectorAll('.langs [role="tab"]').forEach(function(b){
+    b.addEventListener('click',function(){show(b.getAttribute('data-lang'));});
+  });
+  function fromHash(){
+    var h=(location.hash||'').replace('#','');
+    if(h==='es'||h==='de'||h==='en'){show(h);var s=document.getElementById('amazing-girls');if(s){s.scrollIntoView();}}
+  }
+  window.addEventListener('hashchange',fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>
