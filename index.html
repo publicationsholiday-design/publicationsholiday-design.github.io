@@ -2,496 +2,407 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Holiday Publications — Apps &amp; Books for Everyday Life</title>
-<meta name="description" content="Holiday Publications is a small independent studio making feel-good apps and books — recipes, travel planning, daily readings, detective puzzles and puzzle books on Amazon.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cook, Read &amp; Play: cookbooks, puzzle books, mysteries and games</title>
+<meta name="description" content="Easy cookbooks by Cullen Cooke Berry for seniors, teens, beginners, parties and holidays, plus Detective Hutch mysteries, sweet romance, puzzle books, kids’ stories and mobile games.">
 <link rel="canonical" href="https://planmytravelapp.com/">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Holiday Publications — Apps &amp; Books for Everyday Life">
-<meta property="og:description" content="Recipes, travel plans, daily readings and puzzles — feel-good apps and books from one small studio.">
 <meta name="robots" content="index, follow">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-
+<meta name="theme-color" content="#2046C8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://planmytravelapp.com/">
+<meta property="og:title" content="Cook, Read &amp; Play: cookbooks, puzzle books, mysteries and games">
+<meta property="og:description" content="Easy cookbooks by Cullen Cooke Berry for seniors, teens, beginners, parties and holidays, plus Detective Hutch mysteries, sweet romance, puzzle books, kids’ stories and mobile games.">
+<meta property="og:image" content="https://planmytravelapp.com/home/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="home/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="home/covers/seniors-big.webp" as="image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Holiday Publications", "alternateName": "Cook, Read & Play", "url": "https://planmytravelapp.com/", "email": "publicationsholiday@gmail.com", "description": "Easy cookbooks by Cullen Cooke Berry for seniors, teens, beginners, parties and holidays, plus Detective Hutch mysteries, sweet romance, puzzle books, kids’ stories and mobile games."}</script>
 <style>
-  :root{
-    --ink:#3B2A22;            /* warm brown text, not black */
-    --ink-soft:#6E5A4E;
-    --cream:#FFF8EF;          /* page */
-    --cream-2:#FFEFE0;        /* soft peach */
-    --card:#FFFFFF;
-    --coral:#F4703A;          /* primary accent */
-    --coral-deep:#E2571E;
-    --sun:#F7B733;            /* warm yellow */
-    --leaf:#5BB07A;           /* fresh green */
-    --sky:#5AA9E6;            /* soft blue */
-    --grape:#8E6BC9;          /* soft purple (numastra) */
-    --rose:#EF6F8E;
-    --display:'Fraunces',Georgia,serif;
-    --body:'Nunito',system-ui,sans-serif;
-    --radius:22px;
-    --shadow:0 14px 34px rgba(226,87,30,.10),0 3px 10px rgba(59,42,34,.06);
-    --shadow-hover:0 22px 48px rgba(226,87,30,.18),0 6px 16px rgba(59,42,34,.08);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
+@font-face{font-family:Gabarito;src:url(home/fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Atkinson;src:url(home/fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Atkinson;src:url(home/fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Digits;src:url(home/fonts/digits-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+30-39}
+@font-face{font-family:Digits;src:url(home/fonts/digits-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+30-39}
+:root{color-scheme:light;--cobalt:#2046C8;--deep:#14204D;--butter:#FFD33D;--pale:#FFF2BF;--blush:#FFDCD6;--white:#fff;--u:15px;
+--title:Gabarito,"Trebuchet MS",system-ui,sans-serif;--text:Digits,Atkinson,Verdana,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--white);color:var(--deep);font:400 18px/1.5 var(--text);overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--title);line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,50px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:clamp(26px,2.6vw,34px);font-weight:750}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:20px}
+.band{padding-block:clamp(52px,7vw,92px)}
+.lead{max-width:62ch;margin-top:14px}p,small{text-wrap:pretty}
+.btn{display:inline-block;background:var(--butter);color:var(--deep);font:750 19px/1.2 var(--title);text-decoration:none;padding:15px 26px;border-radius:10px;border:2px solid transparent}
+.btn:hover{background:#FFE07A}
+.btn.line{background:none;border-color:currentColor;color:inherit}.btn.line:hover{background:rgba(255,255,255,.14)}
+.btns[hidden]{display:none}#won{margin-top:4px}.btns:not([hidden]){display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+:focus-visible{outline:3px solid var(--butter);outline-offset:3px;border-radius:6px}
+.light :focus-visible{outline-color:var(--cobalt)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:20;background:#fff;padding:10px 16px}
 
-  body{
-    font-family:var(--body);color:var(--ink);
-    background:
-      radial-gradient(ellipse 70% 40% at 50% -5%, rgba(247,183,51,.22), transparent 60%),
-      radial-gradient(ellipse 60% 40% at 100% 15%, rgba(244,112,58,.10), transparent 55%),
-      radial-gradient(ellipse 60% 40% at 0% 40%, rgba(91,176,122,.10), transparent 55%),
-      var(--cream);
-    background-attachment:fixed;
-    -webkit-font-smoothing:antialiased;
-    padding:clamp(1.25rem,4vw,2.5rem) clamp(1rem,5vw,2rem) 3rem;
-  }
-  .sheet{max-width:1080px;margin:0 auto}
+header.top{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:3px solid var(--cobalt)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:74px}
+.brand{font:850 27px/1 var(--title);color:var(--cobalt);text-decoration:none;white-space:nowrap}.brand small{display:block;margin-top:5px;font:400 15px/1.2 var(--text);color:var(--deep)}
+.top ul{display:flex;gap:4px;margin-left:auto}
+.top li{flex:none}.top li a{display:block;padding:11px 10px;font-size:17px;text-decoration:none;white-space:nowrap;border-radius:8px}
+.top li a:hover{background:var(--pale)}
 
-  /* ---------- masthead ---------- */
-  header{text-align:center;padding:1.5rem 0 .5rem}
-  .eyebrow{
-    display:inline-block;font-weight:800;font-size:.72rem;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--coral-deep);
-    background:var(--cream-2);border-radius:999px;padding:.5rem 1.1rem;
-  }
-  .brand{
-    font-family:var(--display);font-weight:700;
-    font-size:clamp(2.3rem,8vw,4.4rem);line-height:1.02;letter-spacing:-.01em;
-    margin:1.1rem 0 .3rem;color:var(--ink);
-  }
-  .brand .amp{color:var(--coral)}
-  .standfirst{
-    max-width:38rem;margin:.9rem auto 0;font-size:clamp(1rem,2.4vw,1.18rem);
-    line-height:1.7;color:var(--ink-soft);
-  }
-  .sun-divider{
-    display:flex;align-items:center;justify-content:center;gap:.7rem;
-    margin:1.8rem auto .4rem;color:var(--sun);
-  }
-  .sun-divider::before,.sun-divider::after{
-    content:"";height:2px;width:min(80px,16vw);border-radius:2px;
-    background:linear-gradient(90deg,transparent,var(--sun));
-  }
-  .sun-divider::after{background:linear-gradient(90deg,var(--sun),transparent)}
+.counter{background:var(--cobalt);color:var(--white);overflow:clip;transition:background-color .5s}.counter.dark{background:var(--deep)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:30px 24px}
+h1{font-size:clamp(38px,4.7vw,60px);font-weight:850;letter-spacing:-.015em;max-width:11.4em;min-height:3.15em;display:grid;align-content:end}
+.pick{margin-top:20px;max-width:34em}
+.pick h2{font-size:clamp(22px,2vw,27px);font-weight:700;letter-spacing:0}
+.pick p{margin-top:5px;min-height:3em}.pick .by{min-height:0;margin-top:4px;font-size:17px;font-weight:700}.pick .btns{margin-top:14px}
+.stage{display:grid;place-items:center;perspective:1300px;min-height:386px}
+.stage a{display:block}
+.vol{position:relative;display:block;height:calc(var(--h)*34.5px);aspect-ratio:var(--r);transform-style:preserve-3d;transform:rotateY(var(--ry,-27deg)) rotateX(var(--rx,3deg));transition:transform .25s ease-out}
+.vol img{position:absolute;inset:0;width:100%;height:100%;border-radius:2px 5px 5px 2px;transform:translateZ(15px);backface-visibility:hidden}
+.vol i{position:absolute;top:4px;bottom:4px;right:-15px;width:30px;transform:rotateY(90deg);background:repeating-linear-gradient(90deg,#fff 0 2px,#dfe3ee 2px 3px)}
+.vol::before{content:"";position:absolute;inset:0;transform:translateZ(-15px);background:#0f2a86;border-radius:3px}
+.vol::after{content:"";position:absolute;left:3%;right:-12%;bottom:-20px;height:26px;background:rgba(9,20,70,.5);filter:blur(12px);transform:translateZ(-20px)}
+.vol.app{height:270px}.vol.app img{border-radius:22%}.vol.app i{inset:0;width:auto;transform:none;background:#4B63C9;border-radius:22%}.vol.app::before{background:#3A50B0;border-radius:22%}.vol.app::after{bottom:-34px}
+.shelf{position:relative}
+.shelf ul{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;min-height:calc(11*var(--u) + 17px);max-width:1240px;margin-inline:auto;overflow:auto hidden;scroll-snap-type:x proximity;padding:16px 20px 0;scrollbar-width:none}
+.shelf ul::-webkit-scrollbar{display:none}
+.shelf li{flex:none;scroll-snap-align:center}
+.shelf button{display:block;padding:0;border:0;background:none;border-radius:3px 3px 0 0;cursor:pointer}
+.shelf img{height:calc(var(--h)*var(--u));width:auto;max-width:none;border-radius:2px 2px 0 0;transition:transform .18s ease-out}
+.shelf button:hover img{transform:translateY(-9px)}
+.shelf button[aria-pressed=true] img{transform:translateY(-6px);box-shadow:0 0 0 4px var(--butter),0 12px 0 0 var(--butter)}
+.shelf ul.apps{justify-content:safe center;gap:clamp(18px,4vw,56px)}.apps li{padding-bottom:18px}.apps img{height:120px;border-radius:22%}.shelf .apps button[aria-pressed=true] img{box-shadow:0 0 0 5px var(--butter)}
+.board{background:var(--white);color:var(--deep);border-bottom:5px solid var(--deep)}
+.board .wrap{display:flex;align-items:center;justify-content:space-between;gap:4px 24px}
+.tabs{display:flex;gap:6px;margin-left:-12px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs button{position:relative;flex:none;border:0;background:none;color:inherit;font:700 18px/1 var(--title);padding:17px 12px 18px;cursor:pointer}
+.tabs button:hover{color:var(--cobalt)}.tabs button[aria-pressed=true]{color:var(--cobalt)}
+.tabs button::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:4px;border-radius:2px;background:#D5DCF3;opacity:0}.tabs button[aria-pressed=true]::after{opacity:1}
+.tabs i{position:absolute;z-index:1;left:12px;right:12px;bottom:8px;height:4px;border-radius:2px;background:var(--cobalt);transform:scaleX(0);transform-origin:left}
+.board .stop{display:flex;align-items:center;gap:9px;flex:none;border:0;background:none;color:inherit;font:700 16px/1 var(--text);padding:14px 0;cursor:pointer}.board .stop:hover{color:var(--cobalt)}
+.stop svg{width:18px;height:18px;fill:currentColor}
+.author{margin-top:12px}
 
-  /* ---------- section head ---------- */
-  .sec{margin-top:clamp(2.5rem,6vw,3.75rem)}
-  .sec-head{display:flex;align-items:center;gap:.85rem;margin-bottom:1.5rem}
-  .sec-emoji{font-size:1.5rem;line-height:1}
-  .sec-title{font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,4vw,2.1rem);color:var(--ink)}
-  .sec-line{flex:1 1 auto;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--cream-2),transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips button{font:700 18px/1 var(--title);color:var(--cobalt);background:var(--white);border:2px solid var(--cobalt);border-radius:10px;padding:13px 16px;cursor:pointer}
+.chips span{font-weight:500;margin-left:3px}
+.chips button:hover{background:var(--pale)}
+.chips button[aria-pressed=true]{background:var(--cobalt);color:var(--white)}
+.books{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:34px;row-gap:34px}
+.books li[hidden]{display:none}
+.books a{display:block;height:100%;text-decoration:none}
+.pic{display:flex;align-items:flex-end;justify-content:center;height:206px;border-bottom:7px solid var(--cobalt)}
+.pic img{height:calc(var(--h)*17.6px);width:auto;border-radius:2px 2px 0 0;box-shadow:5px 0 0 -2px #dfe3ee;transition:transform .18s ease-out}
+.books a:hover .pic img,.books a:focus-visible .pic img{transform:translateY(-10px)}
+.books b{display:block;margin:13px 12px 0;font:700 18px/1.2 var(--title)}
+.books small{display:block;margin:6px 12px 0;font-size:16px;line-height:1.4}
+.books em{display:inline-block;margin:8px 12px 0;font-style:normal;font-weight:700;font-size:16px;color:var(--cobalt);text-decoration:underline;text-underline-offset:3px}
+.more{margin-top:32px;font:750 19px/1.2 var(--title);background:var(--cobalt);color:var(--white);border:0;border-radius:10px;padding:16px 26px;cursor:pointer}
+.more:hover{background:var(--deep)}
 
-  /* ---------- app cards ---------- */
-  .apps{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
-  @media(max-width:680px){.apps{grid-template-columns:1fr}}
-  .app{
-    position:relative;display:flex;flex-direction:column;overflow:hidden;
-    background:var(--card);border-radius:var(--radius);text-decoration:none;
-    box-shadow:var(--shadow);color:var(--ink);
-    transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease;
-    border:1px solid rgba(255,255,255,.6);
-  }
-  .app:hover,.app:focus-visible{transform:translateY(-6px);box-shadow:var(--shadow-hover);outline:none}
-  .app:focus-visible{box-shadow:0 0 0 3px var(--coral),var(--shadow-hover)}
-  .app.flagship{grid-column:auto}
+.try{background:var(--butter)}
+.try .wrap{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between;padding-block:34px}
+.try h2{font-size:clamp(26px,3vw,36px)}.try p{margin-top:6px;max-width:56ch}
+.try .btn{background:var(--deep);color:var(--white)}.try .btn:hover{background:var(--cobalt)}
 
-  .app-figure{position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;background:var(--cream-2);display:flex;align-items:center;justify-content:center}
-  .app.flagship .app-figure{aspect-ratio:16/10}
-  .app-figure img{max-width:100%;max-height:100%;width:auto;height:100%;object-fit:contain;display:block;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
-  .app:hover .app-figure img{transform:scale(1.03)}
+.two{display:grid;grid-template-columns:1fr 1fr}
+.two>div{padding:clamp(44px,5vw,72px) clamp(20px,4vw,64px) 0;display:flex;flex-direction:column}
+.two>div:first-child{padding-left:max(20px,calc((100vw - 1240px)/2 + 20px))}
+.two>div:last-child{padding-right:max(20px,calc((100vw - 1240px)/2 + 20px))}
+.night{background:var(--deep);color:var(--white)}.blush{background:var(--blush)}
+.blush .btn{background:var(--deep);color:var(--white)}.blush .btn:hover{background:var(--cobalt)}
+.two h2{font-size:clamp(30px,3.2vw,42px)}
+.stand{display:flex;align-items:flex-end;gap:10px;margin-top:auto;padding-top:36px}
+.stand li{flex:1 1 0}.stand img{width:100%;border-radius:3px 3px 0 0}
 
-  .tag{
-    position:absolute;top:.9rem;left:.9rem;z-index:2;
-    font-weight:800;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
-    color:#fff;padding:.4rem .75rem;border-radius:999px;
-    box-shadow:0 4px 12px rgba(0,0,0,.18);
-  }
-  .tag.t-recipes{background:var(--coral)}
-  .tag.t-travel{background:var(--sky)}
-  .tag.t-daily{background:var(--grape)}
-  .tag.t-flag{background:var(--leaf)}
+.row{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:36px;border-bottom:7px solid var(--cobalt);overflow-x:auto;scrollbar-width:none}
+.row li{flex:0 0 auto}.row img{height:calc(var(--h)*17.4px);width:auto;max-width:none;border-radius:2px 2px 0 0}
+.light .btn.line:hover{background:var(--pale)}
 
-  .app-body{padding:1.35rem 1.4rem 1.4rem;display:flex;flex-direction:column;flex:1 1 auto}
-  .app h3{font-family:var(--display);font-weight:700;font-size:1.4rem;line-height:1.15;margin-bottom:.5rem}
-  .app.flagship h3{font-size:1.4rem}
-  .app p{font-size:.96rem;line-height:1.6;color:var(--ink-soft);flex:1 1 auto;margin-bottom:1.1rem}
-  .app.flagship p{max-width:none}
+.kids{background:var(--pale)}
+.kids .pair{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:34px}
+.kids a.set{display:block;text-decoration:none}
+.kids .stand{margin-top:0;padding-top:0;gap:6px;border-bottom:7px solid var(--cobalt)}
+.kids h3{margin-top:16px}.kids .set p{margin-top:6px}.kids .set span{display:inline-block;margin-top:8px;color:var(--cobalt);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
-  .go{
-    align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;
-    font-weight:800;font-size:.9rem;color:#fff;background:var(--coral);
-    padding:.7rem 1.2rem;border-radius:999px;
-    transition:background .2s ease,gap .2s ease;
-  }
-  .app:hover .go{background:var(--coral-deep);gap:.8rem}
-  .app.flagship .go{background:var(--leaf)}
-  .app.flagship:hover .go{background:#489064}
-  .go .arr{transition:transform .2s ease}
-  .app:hover .go .arr{transform:translateX(3px)}
-  /* per-card accent on the button */
-  .app.travel .go{background:var(--sky)} .app.travel:hover .go{background:#3f93d1}
-  .app.daily .go{background:var(--grape)} .app.daily:hover .go{background:#7654b3}
+.play{background:var(--deep);color:var(--white)}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:24px 64px;align-items:end}
+.phones{margin-top:clamp(48px,6vw,76px)}
+.code{display:flex;flex-wrap:wrap;gap:14px 20px;margin-top:28px}
+.word{display:flex;gap:5px}
+.cell{display:grid;justify-items:center;gap:5px;width:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer;font:inherit}
+.cell b{display:grid;place-items:center;width:100%;height:54px;border-radius:7px;background:var(--white);color:var(--deep);font:800 30px/1 var(--title);border:3px solid transparent}
+.cell.on b{border-color:var(--butter);background:var(--pale)}
+.cell.ok{cursor:default}.cell.ok b{background:var(--butter)}
+.cell span{font-size:17px;font-weight:700}
+.keys{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+.keys button{height:46px;border:0;border-radius:7px;background:#2B3A78;color:var(--white);font:700 19px/1 var(--title);cursor:pointer;padding:0}
+.keys button:hover{background:var(--cobalt)}.keys button:disabled{opacity:.32;cursor:default}
+.say2{min-height:3em;max-width:52ch;align-self:start}
+.hint{justify-self:start;align-self:start;background:none;border:0;padding:8px 0;color:var(--butter);font:700 17px/1.2 var(--text);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.list{display:grid;gap:18px}
+.list li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:center}
+.list img{width:72px;border-radius:24%}
+.list b{display:block;font:700 21px/1.15 var(--title)}
+.list small{display:block;font-size:16px;line-height:1.35;margin-top:2px}
+.st{display:flex;flex-wrap:wrap;gap:0 18px}
+.st a{font-size:16px;font-weight:700;padding:6px 0;text-underline-offset:3px}
+.play .st a{color:var(--butter)}.daily .st a{color:var(--cobalt)}
+.play .list{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 26px;margin-top:28px}.play .list li{align-items:start}
+.daily .list{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;margin-top:30px}.daily .list li{align-items:start}
 
-  /* ---------- books ---------- */
-  .shelves{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
-  .shelf{
-    display:flex;flex-direction:column;background:var(--card);border-radius:var(--radius);
-    text-decoration:none;color:var(--ink);box-shadow:var(--shadow);
-    padding:1.6rem 1.5rem 1.5rem;border:1px solid rgba(255,255,255,.6);
-    transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease;
-  }
-  .shelf:hover,.shelf:focus-visible{transform:translateY(-5px);box-shadow:var(--shadow-hover);outline:none}
-  .shelf:focus-visible{box-shadow:0 0 0 3px var(--sun),var(--shadow-hover)}
-  .shelf-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:.9rem}
-  .shelf-by{font-weight:800;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
-  .stamp{font-weight:800;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;
-    color:#fff;background:var(--sun);border-radius:999px;padding:.32rem .7rem}
-  .stamp.puz{background:var(--rose)}
-  .shelf h3{font-family:var(--display);font-weight:700;font-size:1.3rem;line-height:1.2;margin-bottom:.5rem}
-  .shelf p{font-size:.93rem;line-height:1.6;color:var(--ink-soft);flex:1 1 auto;margin-bottom:1.1rem}
-  .shelf p em{color:var(--ink);font-style:italic;font-weight:600}
-  .shelf-go{align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;
-    font-weight:800;font-size:.88rem;color:var(--coral-deep)}
-  .shelf-go .arr{transition:transform .2s ease}
-  .shelf:hover .shelf-go .arr{transform:translateX(3px)}
+footer{background:var(--cobalt);color:var(--white);padding-block:44px}
+footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px 64px}footer div>ul{margin-top:10px}footer .who{display:block}footer .who a{font-weight:700}
+footer b{font:800 25px/1.1 var(--title)}footer p{margin-top:8px;max-width:46ch}
+footer ul{display:flex;flex-wrap:wrap;gap:4px 24px;align-content:start}footer li a{display:inline-block;padding:8px 0;text-underline-offset:3px}
 
-  .bridge{text-align:center;max-width:40rem;margin:1.6rem auto 0;font-size:.95rem;line-height:1.7;color:var(--ink-soft)}
-  .bridge b{color:var(--coral-deep);font-weight:800}
-  .bridge a{color:var(--coral-deep);font-weight:800}
-
-  /* ---------- footer ---------- */
-  .signoff{margin-top:clamp(3rem,7vw,4.5rem);text-align:center;padding-top:1.5rem;
-    border-top:2px solid var(--cream-2)}
-  .signoff p{font-size:.9rem;line-height:1.9;color:var(--ink-soft)}
-  .signoff a{color:var(--coral-deep);text-decoration:none;font-weight:700}
-  .signoff a:hover{text-decoration:underline}
-  .heart{color:var(--rose)}
-
-  @media (prefers-reduced-motion:reduce){
-    *{transition:none!important}
-    .app-figure img{transition:none}
-  }
-
-  /* ---------- per-app brand colours ---------- */
-  .app.c-cook   .go{background:var(--coral)}       .app.c-cook:hover   .go{background:var(--coral-deep)}
-  .app.c-travel .go{background:#2E9E9E}            .app.c-travel:hover .go{background:#247e7e}
-  .app.c-daily  .go{background:var(--grape)}       .app.c-daily:hover  .go{background:#7654b3}
-  .app.c-hutch  .go{background:#B8862B}            .app.c-hutch:hover  .go{background:#966d20}
-  .app.c-cook   .tag{background:var(--coral)}
-  .app.c-travel .tag{background:#2E9E9E}
-  .app.c-daily  .tag{background:var(--grape)}
-  .app.c-hutch  .tag{background:#B8862B}
-  /* thin coloured top edge so each card reads as its own brand */
-  .app{border-top:5px solid var(--coral)}
-  .app.c-cook{border-top-color:var(--coral)}
-  .app.c-travel{border-top-color:#2E9E9E}
-  .app.c-daily{border-top-color:var(--grape)}
-  .app.c-hutch{border-top-color:#B8862B}
-
-
-  /* letterbox margins tinted per brand so 'contain' looks intentional */
-  .app.c-cook   .app-figure{background:#FFE9DC}
-  .app.c-travel .app-figure{background:#DBF0F0}
-  .app.c-daily  .app-figure{background:#EFE7FB}
-  .app.c-hutch  .app-figure{background:#F3E9D2}
-
-
-  /* ---------- book card imagery (added) ---------- */
-  .shelf{padding:0;overflow:hidden}
-  .shelf-body{padding:1.4rem 1.5rem 1.5rem;display:flex;flex-direction:column;flex:1 1 auto}
-  .shelf-figure{position:relative;width:100%;aspect-ratio:4/3;overflow:hidden;
-    display:flex;align-items:center;justify-content:center;
-    border-bottom:1px solid rgba(59,42,34,.08)}
-  .shelf-figure img{max-width:100%;max-height:100%;width:auto;height:100%;
-    object-fit:contain;display:block;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
-  .shelf:hover .shelf-figure img{transform:scale(1.03)}
-  .shelf.b-mystery .shelf-figure{background:#1c140c}   /* dark noir margin suits the poster */
-  .shelf.b-puzzle  .shelf-figure{background:#12161c}
-  .shelf.b-romance .shelf-figure{background:#3a265c}
-  .stamp.rom{background:#C9466F}
-  .shelf.b-kids .shelf-figure{background:#FFF1D6}
-  .stamp.kids{background:#F26B5B}
-  .stamp.kids2{background:#2F8FD0}
-  .kids-intro{max-width:44rem;margin:-.4rem 0 1.4rem;font-size:.98rem;line-height:1.7;color:var(--ink-soft)}
-  .shelf-figure .stamp{position:absolute;top:.85rem;right:.85rem;z-index:2}
-
-
-  /* hero promo carousel */
-  .promo-hero{max-width:900px;margin:0 auto 8px;position:relative;border-radius:20px;overflow:hidden;box-shadow:0 18px 50px rgba(26,43,60,.20)}
-  .promo-hero .slide{width:100%;display:block;opacity:0;position:absolute;top:0;left:0;transition:opacity 1s ease;transform:scale(1.02)}
-  .promo-hero .slide.active{opacity:1;position:relative;animation:kenburns 6s ease-in-out}
-  @keyframes kenburns{0%{transform:scale(1.06)}100%{transform:scale(1)}}
-  .promo-cta{position:absolute;left:0;right:0;bottom:0;padding:20px;text-align:center;background:linear-gradient(transparent,rgba(10,20,30,.72));display:flex;flex-direction:column;align-items:center;gap:10px}
-  .promo-cta .pc-line{color:#fff;font-weight:800;font-size:clamp(15px,2.4vw,22px);text-shadow:0 2px 10px rgba(0,0,0,.5);letter-spacing:.01em}
-  .promo-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-  .promo-btns a{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#14304a;text-decoration:none;font-weight:800;font-size:13px;padding:10px 18px;border-radius:30px;box-shadow:0 6px 16px rgba(0,0,0,.25);transition:transform .15s}
-  .promo-btns a:hover{transform:translateY(-2px)}
-  .promo-btns a.alt{background:#E8862B;color:#fff}
-  .promo-dots{text-align:center;margin:12px 0 4px}
-  .promo-dots span{display:inline-block;width:9px;height:9px;border-radius:50%;background:rgba(26,122,110,.3);margin:0 4px;cursor:pointer;transition:background .3s,width .3s}
-  .promo-dots span.on{background:#1A7A6E;width:22px;border-radius:5px}
-  @media(max-width:600px){.promo-cta{padding:14px}}
-
-  /* moved intro - now an about-us closer */
-  .about-footer{margin-top:36px;padding-top:30px;border-top:1px solid rgba(26,43,60,.12);text-align:center}
+@media(max-width:1000px){
+ .top .wrap{flex-wrap:wrap;gap:0;padding-block:12px 0}.top ul{margin:4px -20px 0;padding-inline:8px;overflow-x:auto;width:calc(100% + 40px);scrollbar-width:none}
+ header.top{position:static}html{scroll-padding-top:16px}
+ .books{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .two{grid-template-columns:1fr}.two>div,.two>div:first-child,.two>div:last-child{padding-inline:20px}
+ .stand{max-width:620px;width:100%}
+ .desk{grid-template-columns:1fr}
+ footer .wrap{grid-template-columns:1fr}.daily .list{grid-template-columns:1fr}.play .list{grid-template-columns:1fr 1fr}
+}
+@media(max-width:700px){
+ :root{--u:12.5px}
+ .band{padding-block:52px}
+ .hero{grid-template-columns:1fr;gap:12px;padding-block:24px 14px}
+ .stage{order:1;min-height:252px}.vol.app{height:190px}.apps img{height:92px}.shelf ul.apps{justify-content:flex-start}.pick{margin-top:0}.say{display:contents}h1{order:0;font-size:min(33px,8.6vw);max-width:none;min-height:2.1em}.pick{order:2}.pick .btn.line:not(.keep){display:none}.pick h2{min-height:2.1em;display:grid;align-content:end}.pick .btns{margin-top:14px}
+ .vol{height:calc(var(--h)*20.5px)}
+ .pick p{min-height:3em}
+ .shelf ul{justify-content:flex-start}
+ .board .wrap{padding-right:8px;gap:8px}.stop span{display:none}.board .stop{padding:14px 12px}
+ .books{grid-template-columns:1fr 1fr;row-gap:28px}
+ .chips{gap:8px}.chips button{font-size:17px;padding:13px 13px}
+ .kids .pair{grid-template-columns:1fr;gap:36px}
+ .play .list{grid-template-columns:1fr}
+ .cell{width:40px}.cell b{height:50px;font-size:27px}.code{gap:14px 22px}
+ .keys{grid-template-columns:repeat(7,minmax(0,1fr))}
+}
+@media(min-width:701px) and (max-height:730px){:root{--u:12.6px}h1{font-size:clamp(36px,4vw,50px)}.hero{padding-block:20px 14px}.stage{min-height:334px}.vol{height:calc(var(--h)*29.5px)}.vol.app{height:236px}.apps img{height:104px}}
+@media(prefers-reduced-motion:reduce){.board .stop{display:none}html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<main class="sheet">
+<a class="skip" href="#cookbooks">Skip to the cookbooks</a>
+<header class="top light"><nav class="wrap" aria-label="Main">
+<a class="brand" href="#top">Cook, Read &amp; Play<small>One stop for cookbooks, puzzles, games and more</small></a>
+<ul><li><a href="#cookbooks">Cookbooks</a></li><li><a href="#puzzles">Puzzle books</a></li><li><a href="#games">Games and apps</a></li><li><a href="#stories">Mysteries and romance</a></li><li><a href="#kids">Kids</a></li></ul>
+</nav></header>
+<main id="top">
 
-  <div class="promo-hero" id="promoHero">
-    <img class="slide active" src="promo-1.png" alt="Plan My Travel - explore the world, plan perfectly">
-    <img class="slide" src="promo-2.png" alt="Plan My Travel - dream destinations and smart itineraries">
-    <img class="slide" src="promo-3.png" alt="Plan My Travel - plan smarter, travel better">
-    <div class="promo-cta">
-      <div class="pc-line" id="pcLine">Plan any trip in seconds - 180+ cities worldwide</div>
-      <div class="promo-btns">
-        <a href="https://apps.apple.com/us/app/plan-my-travel-itinerary/id6775488087" target="_blank" rel="noopener">&#63743; App Store</a>
-        <a class="alt" href="https://play.google.com/store/apps/details?id=game.planmytravel.plan_my_travel" target="_blank" rel="noopener">&#9654; Google Play</a>
-      </div>
-    </div>
+<section class="counter" id="counter" aria-label="Featured books and games">
+<div class="wrap hero">
+ <div class="say">
+  <h1 id="ph">Cookbooks for everyone at your table</h1>
+  <div class="pick" id="pick">
+   <h2 id="pt">Easy Large Print Cookbook for Seniors</h2>
+   <p class="by" id="pb">By Cullen Cooke Berry</p>
+   <p id="pd">40 small-batch comfort food recipes for one or two, in big, clear print.</p>
+   <div class="btns"><a class="btn" id="pa" href="https://www.amazon.com/dp/B0HMNSGKFS" target="_blank" rel="noopener">Buy on Amazon</a><a class="btn line" id="pz" href="#cookbooks">See all 31 cookbooks</a></div>
   </div>
-  <div class="promo-dots" id="promoDots"><span class="on"></span><span></span><span></span></div>
+ </div>
+ <div class="stage" id="stage"><a id="pl" href="https://www.amazon.com/dp/B0HMNSGKFS" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span class="vol" id="vol" style="--h:11;--r:300/388"><img id="pi" src="home/covers/seniors-big.webp" alt=""><i></i></span></a></div>
+</div>
+<div class="shelf"><ul id="shelf"><li style="--h:9"><button type="button" data-k="teens" aria-pressed="false" aria-label="Life Skills Cookbook for Teens"><img data-c="teens" src="home/covers/teens.webp" width="300" height="450" alt=""></button></li><li style="--h:9"><button type="button" data-k="appetizer" aria-pressed="false" aria-label="Appetizer Recipes Cookbook"><img data-c="appetizer" src="home/covers/appetizer.webp" width="300" height="450" alt=""></button></li><li style="--h:11"><button type="button" data-k="seniors" aria-pressed="false" aria-label="Easy Large Print Cookbook for Seniors"><img data-c="seniors" src="home/covers/seniors.webp" width="300" height="388" alt=""></button></li><li style="--h:9.6"><button type="button" data-k="cooke" aria-pressed="false" aria-label="Detective Cooke Adventures Recipes Cookbook"><img data-c="cooke" src="home/covers/cooke.webp" width="300" height="480" alt=""></button></li><li style="--h:11"><button type="button" data-k="mocktail" aria-pressed="false" aria-label="Mocktail Recipe Book"><img data-c="mocktail" src="home/covers/mocktail.webp" width="300" height="388" alt=""></button></li><li style="--h:9"><button type="button" data-k="beginners" aria-pressed="false" aria-label="Cooking for Beginners"><img data-c="beginners" src="home/covers/beginners.webp" width="300" height="450" alt=""></button></li><li style="--h:11"><button type="button" data-k="slow" aria-pressed="false" aria-label="Slow Cooker Recipes Cookbook for Seniors"><img data-c="slow" src="home/covers/slow.webp" width="300" height="400" alt=""></button></li><li style="--h:10"><button type="button" data-k="drymix" aria-pressed="false" aria-label="Dry Mix Pantry Recipes Cookbook"><img data-c="drymix" src="home/covers/drymix.webp" width="300" height="480" alt=""></button></li><li style="--h:9"><button type="button" data-k="soccer" aria-pressed="false" aria-label="Soccer Game Day Recipes"><img data-c="soccer" src="home/covers/soccer.webp" width="300" height="450" alt=""></button></li><li style="--h:11"><button type="button" data-k="airfryer" aria-pressed="false" aria-label="Air Fryer Recipes Cookbook for Seniors"><img data-c="airfryer" src="home/covers/airfryer.webp" width="300" height="388" alt=""></button></li></ul>
+<div class="board"><div class="wrap"><div class="tabs" id="tabs" role="group" aria-label="Choose a shelf"><button type="button" data-n="0" aria-pressed="true">Cookbooks<i></i></button><button type="button" data-n="1" aria-pressed="false">Puzzle books<i></i></button><button type="button" data-n="2" aria-pressed="false">Games<i></i></button><button type="button" data-n="3" aria-pressed="false">Mysteries and romance<i></i></button><button type="button" data-n="4" aria-pressed="false">Kids’ stories<i></i></button></div><button type="button" class="stop" id="stop"><svg viewBox="0 0 18 18" aria-hidden="true"><path id="ic" d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg><span id="st">Pause</span></button></div></div></div>
+</section>
 
+<section class="band light" id="cookbooks"><div class="wrap">
+<h2>Who are you cooking for?</h2>
+<p class="author">All 31 cookbooks are by <a href="https://www.amazon.com/stores/Cullen-Cooke-Berry/author/B0FK2VM5YM" target="_blank" rel="noopener">Cullen Cooke Berry</a>.</p>
+<div class="chips" role="group" aria-label="Filter cookbooks"><button type="button" id="f-all" data-g="all" aria-pressed="true">Everyone <span>31</span></button><button type="button" id="f-seniors" data-g="seniors" aria-pressed="false">Seniors <span>5</span></button><button type="button" id="f-teens" data-g="teens" aria-pressed="false">Teens and kids <span>4</span></button><button type="button" id="f-beginners" data-g="beginners" aria-pressed="false">Beginners <span>4</span></button><button type="button" id="f-everyday" data-g="everyday" aria-pressed="false">Everyday meals <span>8</span></button><button type="button" id="f-parties" data-g="parties" aria-pressed="false">Parties <span>9</span></button><button type="button" id="f-holidays" data-g="holidays" aria-pressed="false">Holidays <span>8</span></button><button type="button" id="f-drinks" data-g="drinks" aria-pressed="false">Drinks <span>4</span></button></div>
+<ul class="books" id="books"><li data-g="seniors everyday"><a href="https://www.amazon.com/dp/B0HMNSGKFS" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="seniors" src="home/covers/seniors.webp" width="300" height="388" alt="" loading="lazy" decoding="async"></span><b>Easy Large Print Cookbook for Seniors</b><small>40 small-batch comfort food recipes for one or two, in big, clear print.</small><em>Buy on Amazon</em></a></li><li data-g="parties"><a href="https://www.amazon.com/dp/B0FNJW7BJ4" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="appetizer" src="home/covers/appetizer.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Appetizer Recipes Cookbook</b><small>More than 100 party snacks and appetizers.</small><em>Buy on Amazon</em></a></li><li data-g="teens beginners"><a href="https://www.amazon.com/dp/B0HQTM2Y8X" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="teens" src="home/covers/teens.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Life Skills Cookbook for Teens</b><small>34 easy recipes for home alone, family night, friends, dorm life and camp.</small><em>Buy on Amazon</em></a></li><li data-g="beginners everyday"><a href="https://www.amazon.com/dp/B0FK21LPVK" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="beginners" src="home/covers/beginners.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Cooking for Beginners</b><small>Step-by-step recipes that build confidence, one easy meal at a time.</small><em>Buy on Amazon</em></a></li><li data-g="parties"><a href="https://www.amazon.com/dp/B0HMFBW14L" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="soccer" src="home/covers/soccer.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Soccer Game Day Recipes</b><small>30 themed party recipes with soccer trivia and jokes.</small><em>Buy on Amazon</em></a></li><li data-g="everyday beginners"><a href="https://www.amazon.com/dp/B0HY3DF1WH" target="_blank" rel="noopener"><span class="pic" style="--h:10"><img data-c="drymix" src="home/covers/drymix.webp" width="300" height="480" alt="" loading="lazy" decoding="async"></span><b>Dry Mix Pantry Recipes Cookbook</b><small>100 jar mixes for one or two. Make them once and use them all month.</small><em>Buy on Amazon</em></a></li><li data-g="parties everyday"><a href="https://www.amazon.com/dp/B0HY525P5P" target="_blank" rel="noopener"><span class="pic" style="--h:9.6"><img data-c="cooke" src="home/covers/cooke.webp" width="300" height="480" alt="" loading="lazy" decoding="async"></span><b>Detective Cooke Adventures Recipes Cookbook</b><small>36 easy recipes and 12 funny food mysteries. The clue is always in the food.</small><em>Buy on Amazon</em></a></li><li data-g="drinks parties"><a href="https://www.amazon.com/dp/B0HV29LH4M" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="mocktail" src="home/covers/mocktail.webp" width="300" height="388" alt="" loading="lazy" decoding="async"></span><b>Mocktail Recipe Book</b><small>Easy alcohol-free drinks for every day, with a Dry January challenge.</small><em>Buy on Amazon</em></a></li><li data-g="seniors"><a href="https://www.amazon.com/dp/B0HX1XKD8S" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="slow" src="home/covers/slow.webp" width="300" height="400" alt="" loading="lazy" decoding="async"></span><b>Slow Cooker Recipes Cookbook for Seniors</b><small>36 cozy soups and slow cooker meals in large print, with freezer tips.</small><em>Buy on Amazon</em></a></li><li data-g="seniors"><a href="https://www.amazon.com/dp/B0HT8C6K3S" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="airfryer" src="home/covers/airfryer.webp" width="300" height="388" alt="" loading="lazy" decoding="async"></span><b>Air Fryer Recipes Cookbook for Seniors</b><small>36 quick, easy meals for one or two in large print, with time charts.</small><em>Buy on Amazon</em></a></li><li data-g="seniors"><a href="https://www.amazon.com/dp/B0HXFP97H8" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="bakesen" src="home/covers/bakesen.webp" width="300" height="400" alt="" loading="lazy" decoding="async"></span><b>Baking for Seniors Cookbook</b><small>36 small-batch cookies, cakes and pies in large print.</small><em>Buy on Amazon</em></a></li><li data-g="everyday"><a href="https://www.amazon.com/dp/B0FNR3LHYJ" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="salad" src="home/covers/salad.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Salad Recipes Cookbook</b><small>Colorful salads for every mood.</small><em>Buy on Amazon</em></a></li><li data-g="teens"><a href="https://www.amazon.com/dp/B0HM72VH53" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="together" src="home/covers/together.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>We Cook Together</b><small>More than 50 easy recipes for kids, with puzzles, games and jokes.</small><em>Buy on Amazon</em></a></li><li data-g="drinks"><a href="https://www.amazon.com/dp/B0HVY58BXD" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="coffee" src="home/covers/coffee.webp" width="300" height="400" alt="" loading="lazy" decoding="async"></span><b>Coffee Recipes Cookbook</b><small>Lattes, cold brew and frappés at home. No espresso machine needed.</small><em>Buy on Amazon</em></a></li><li data-g="drinks"><a href="https://www.amazon.com/dp/B0HV27RYM9" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="dirtysoda" src="home/covers/dirtysoda.webp" width="300" height="388" alt="" loading="lazy" decoding="async"></span><b>Dirty Soda Recipe Book</b><small>Soda shop favorites, floats and Italian sodas in five minutes.</small><em>Buy on Amazon</em></a></li><li data-g="drinks parties"><a href="https://www.amazon.com/dp/B0HW1S9NZR" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="mparty" src="home/covers/mparty.webp" width="300" height="400" alt="" loading="lazy" decoding="async"></span><b>Mocktail Party Recipe Book</b><small>Alcohol-free punches and party drinks for every holiday.</small><em>Buy on Amazon</em></a></li><li data-g="holidays"><a href="https://www.amazon.com/dp/B0HMNHKNMC" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="irish" src="home/covers/irish.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Irish Recipes Cookbook for St. Patrick’s Day</b><small>30 easy recipes: pub food, soda bread and lucky green treats.</small><em>Buy on Amazon</em></a></li><li data-g="holidays"><a href="https://www.amazon.com/dp/B0HR5QXNX3" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="easter" src="home/covers/easter.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Easter Recipes Cookbook</b><small>30 easy brunch, feast and spring dessert recipes, plus a planner.</small><em>Buy on Amazon</em></a></li><li data-g="parties"><a href="https://www.amazon.com/dp/B0HKT73YPT" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="fft" src="home/covers/fft.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Food for Thought</b><small>29 easy party recipes and 200 food trivia questions for adults.</small><em>Buy on Amazon</em></a></li><li data-g="holidays"><a href="https://www.amazon.com/dp/B0HM6V9HDT" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="thanks" src="home/covers/thanks.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Thanksgiving Recipes Cookbook</b><small>30 easy recipes for small gatherings, and what to do with leftovers.</small><em>Buy on Amazon</em></a></li><li data-g="holidays"><a href="https://www.amazon.com/dp/B0HKN18DDR" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="holiday" src="home/covers/holiday.webp" width="300" height="375" alt="" loading="lazy" decoding="async"></span><b>The All-in-One Holiday Recipe Cookbook</b><small>More than 70 dishes for three seasons of holidays.</small><em>Buy on Amazon</em></a></li><li data-g="holidays parties"><a href="https://www.amazon.com/dp/B0HSNC7XQV" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="xmasapp" src="home/covers/xmasapp.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Christmas Appetizers Cookbook</b><small>32 finger foods, dips, boards and festive drinks.</small><em>Buy on Amazon</em></a></li><li data-g="holidays"><a href="https://www.amazon.com/dp/B0HLN52Z9N" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="xmasrec" src="home/covers/xmasrec.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>The Christmas Recipes Book</b><small>43 easy festive recipes with trivia, jokes and party games.</small><em>Buy on Amazon</em></a></li><li data-g="holidays seniors"><a href="https://www.amazon.com/dp/B0HSMXWQ27" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="cozyxmas" src="home/covers/cozyxmas.webp" width="300" height="388" alt="" loading="lazy" decoding="async"></span><b>Large Print Cozy Christmas Cookbook for Seniors</b><small>36 festive recipes in big, clear print.</small><em>Buy on Amazon</em></a></li><li data-g="holidays teens"><a href="https://www.amazon.com/dp/B0HTJDVBR2" target="_blank" rel="noopener"><span class="pic" style="--h:11"><img data-c="grandma" src="home/covers/grandma.webp" width="300" height="388" alt="" loading="lazy" decoding="async"></span><b>Christmas Baking With Grandma</b><small>30 recipes and 35 activities for ages 4 to 10 and a grandparent.</small><em>Buy on Amazon</em></a></li><li data-g="everyday"><a href="https://www.amazon.com/dp/B0FKZXZQDP" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="instantpot" src="home/covers/instantpot.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Instant Pot Recipes Cookbook</b><small>Homemade meals in minutes.</small><em>Buy on Amazon</em></a></li><li data-g="everyday"><a href="https://www.amazon.com/dp/B0FQ68WJ45" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="superfood" src="home/covers/superfood.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Superfoods Recipes Cookbook</b><small>Superfood recipes from appetizers to desserts.</small><em>Kindle edition on Amazon</em></a></li><li data-g="everyday beginners"><a href="https://www.amazon.com/dp/B0FQNJNYJ3" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="baking" src="home/covers/baking.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Baking Recipes Cookbook</b><small>More than 100 desserts, cookies and bakes.</small><em>Kindle edition on Amazon</em></a></li><li data-g="teens"><a href="https://www.amazon.com/dp/B0FNKJL281" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="lunch" src="home/covers/lunch.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Lunch Recipes Cookbook for Kids</b><small>More than 50 lunch box ideas kids will eat.</small><em>Kindle edition on Amazon</em></a></li><li data-g="parties"><a href="https://www.amazon.com/dp/B0FQ2KK7MH" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="vegan" src="home/covers/vegan.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Vegan Appetizers Cookbook</b><small>More than 100 plant-based snacks and starters.</small><em>Kindle edition on Amazon</em></a></li><li data-g="parties"><a href="https://www.amazon.com/dp/B0FPWXZQPJ" target="_blank" rel="noopener"><span class="pic" style="--h:9"><img data-c="partymeat" src="home/covers/partymeat.webp" width="300" height="450" alt="" loading="lazy" decoding="async"></span><b>Party Meat Appetizer Cookbook</b><small>More than 100 meat and seafood bites for a crowd.</small><em>Kindle edition on Amazon</em></a></li></ul>
+<button type="button" class="more" id="more" hidden>Show all 31 cookbooks</button>
+</div></section>
 
+<section class="try light"><div class="wrap"><div><h2>Try a recipe first</h2><p>More than 1,100 free recipes, sorted by occasion, are on our recipe site.</p></div><a class="btn" href="https://planmytravelapp.com/cookbook-site/">Browse free recipes</a></div></section>
 
-  <!-- ========== APPS ========== -->
-  <section class="sec" aria-labelledby="s-apps">
-    <div class="sec-head">
-      <span class="sec-emoji" aria-hidden="true">📱</span>
-      <h2 class="sec-title" id="s-apps">Our apps</h2>
-      <span class="sec-line" aria-hidden="true"></span>
-    </div>
+<section class="band light" id="puzzles"><div class="wrap">
+<h2>Puzzle books to solve with a pencil</h2>
+<p class="lead">Sudoku from easy to hard, word searches, crosswords, whodunits to crack and coloring books for kids.</p>
+<ul class="row"><li style="--h:9"><a href="https://www.amazon.com/dp/B0DXL7CTRC" target="_blank" rel="noopener"><img data-c="pz_easy" src="home/covers/pz_easy.webp" width="300" height="450" alt="100+ Sudoku Puzzles, All Easy, on Amazon" loading="lazy" decoding="async"></a></li><li style="--h:11"><a href="https://www.amazon.com/dp/B0DY198RWL" target="_blank" rel="noopener"><img data-c="pz_med" src="home/covers/pz_med.webp" width="300" height="388" alt="250+ Sudoku Puzzles, All Medium, on Amazon" loading="lazy" decoding="async"></a></li><li style="--h:11"><a href="https://www.amazon.com/dp/B0DY18SDFN" target="_blank" rel="noopener"><img data-c="pz_hard" src="home/covers/pz_hard.webp" width="300" height="388" alt="500+ Sudoku Puzzles, All Hard, on Amazon" loading="lazy" decoding="async"></a></li><li style="--h:9"><a href="https://www.amazon.com/dp/B0DZJ2P2FG" target="_blank" rel="noopener"><img data-c="pz_uni" src="home/covers/pz_uni.webp" width="300" height="450" alt="Word Search Gift Book: Unicorns in Space with Dogs, on Amazon" loading="lazy" decoding="async"></a></li><li style="--h:9"><a href="https://www.amazon.com/dp/B0F7XXPGYL" target="_blank" rel="noopener"><img data-c="pz_sen" src="home/covers/pz_sen.webp" width="300" height="450" alt="Puzzle Book for Seniors and Adults, on Amazon" loading="lazy" decoding="async"></a></li><li style="--h:9"><a href="https://www.amazon.com/dp/B0GLGT3M3Y" target="_blank" rel="noopener"><img data-c="pz_spring" src="home/covers/pz_spring.webp" width="300" height="450" alt="Detective Hutch’s Springtime Killer Case, on Amazon" loading="lazy" decoding="async"></a></li><li style="--h:11"><a href="https://www.amazon.com/dp/B0G298CKJG" target="_blank" rel="noopener"><img data-c="pz_xmas" src="home/covers/pz_xmas.webp" width="300" height="388" alt="The Christmas Puzzle Book: Jewel Thief Mystery, on Amazon" loading="lazy" decoding="async"></a></li><li style="--h:11"><a href="https://www.amazon.com/dp/B0FHWH548B" target="_blank" rel="noopener"><img data-c="pz_color" src="home/covers/pz_color.webp" width="300" height="388" alt="Coloring Book for Kids with Rhymed Riddles, on Amazon" loading="lazy" decoding="async"></a></li></ul>
+<div class="btns"><a class="btn" href="https://www.amazon.com/stores/JIMMY-S/author/B0DSVRCYC9" target="_blank" rel="noopener">Jimmy S on Amazon</a><a class="btn line" href="https://www.amazon.com/stores/author/B0F28R1F5G/allbooks" target="_blank" rel="noopener">Holiday Publications on Amazon</a></div>
+</div></section>
 
-    <div class="apps">
+<section class="band play" id="games"><div class="wrap">
+<div class="desk"><div><h2>Can you crack this one?</h2>
+<p class="lead">Each letter stands for another letter. Two are done for you. Pick a white tile, then choose the letter you think it is.</p>
+<div class="code" id="code"></div></div>
+<div class="keys" id="keys"></div>
+<p class="say2" id="say" role="status">Clue: something happened in the kitchen.</p>
+<div><button type="button" class="hint" id="hint">Show me a letter</button><div class="btns" id="won" hidden><a class="btn" href="https://apps.apple.com/us/app/detective-hutch-cryptograms/id6771742540" target="_blank" rel="noopener">App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.hutch.crypto_hutch" target="_blank" rel="noopener">Google Play</a></div></div></div>
+<div class="phones"><h2>Games for your phone</h2><ul class="list"><li><img data-c="g_hutch" src="home/icons/hutch.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Detective Hutch</b><small>Cryptograms, crosswords and word searches</small><span class="st"><a href="https://apps.apple.com/us/app/detective-hutch-cryptograms/id6771742540" target="_blank" rel="noopener" aria-label="Detective Hutch on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.hutch.crypto_hutch" target="_blank" rel="noopener" aria-label="Detective Hutch on Google Play">Google Play</a></span></div></li><li><img data-c="g_numberlink" src="home/icons/numberlink.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Number Link</b><small>Trace a path to solve math puzzles</small><span class="st"><a href="https://apps.apple.com/us/app/numberlink-brain-logic-puzzles/id6786154007" target="_blank" rel="noopener" aria-label="Number Link on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.teji.number_link" target="_blank" rel="noopener" aria-label="Number Link on Google Play">Google Play</a></span></div></li><li><img data-c="g_match" src="home/icons/match.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Match Craft</b><small>Swipe logic puzzles and math fun</small><span class="st"><a href="https://apps.apple.com/us/app/match-craft-brain-puzzles/id6774919992" target="_blank" rel="noopener" aria-label="Match Craft on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.gaming.symbo_match" target="_blank" rel="noopener" aria-label="Match Craft on Google Play">Google Play</a></span></div></li><li><img data-c="g_rhyme" src="home/icons/rhyme.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Rhyme Puzzles</b><small>Rhymed crosswords and linked letters</small><span class="st"><a href="https://apps.apple.com/us/app/rhyme-puzzles-word-connect/id6773247618" target="_blank" rel="noopener" aria-label="Rhyme Puzzles on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.teji.crossword_app" target="_blank" rel="noopener" aria-label="Rhyme Puzzles on Google Play">Google Play</a></span></div></li><li><img data-c="g_wordtap" src="home/icons/wordtap.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Word Tap</b><small>Tap the letters to form words</small><span class="st"><a href="https://apps.apple.com/us/app/word-tap-form-letters/id6785185769" target="_blank" rel="noopener" aria-label="Word Tap on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.game.word_tap" target="_blank" rel="noopener" aria-label="Word Tap on Google Play">Google Play</a></span></div></li><li><img data-c="g_wordpool" src="home/icons/wordpool.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Word Pool</b><small>Tilt, roll and spell</small><span class="st"><a href="https://apps.apple.com/us/app/word-pool-find-letters/id6774285607" target="_blank" rel="noopener" aria-label="Word Pool on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.game.word_pool" target="_blank" rel="noopener" aria-label="Word Pool on Google Play">Google Play</a></span></div></li><li><img data-c="g_invaders" src="home/icons/invaders.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Word Invaders</b><small>A word-shooting puzzle</small><span class="st"><a href="https://play.google.com/store/apps/details?id=com.word_invaders" target="_blank" rel="noopener" aria-label="Word Invaders on Google Play">Google Play</a></span></div></li><li><img data-c="g_wordflow" src="home/icons/wordflow.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Word Flow</b><small>Connect letters to make words</small><span class="st"><a href="https://play.google.com/store/apps/details?id=com.wordflow.game" target="_blank" rel="noopener" aria-label="Word Flow on Google Play">Google Play</a></span></div></li></ul></div>
+</div></section>
 
-      <a class="app c-cook" href="https://publicationsholiday-design.github.io/cookbook-site/">
-        <div class="app-figure">
-          <span class="tag t-recipes">Recipes</span>
-          <img src="hero-cookbook.png" alt="All-in-One Recipes Cookbook" loading="lazy">
-        </div>
-        <div class="app-body">
-          <h3>All-in-One Recipes Cookbook</h3>
-          <p>1,100+ recipes in 20 cookbooks, from holiday dinners to party snacks. Cook with audio steps and build a grocery list as you go.</p>
-          <span class="go">Find a recipe <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
+<section class="band daily light" id="apps"><div class="wrap">
+<h2>Apps for every day</h2><ul class="list"><li><img data-c="g_cook" src="home/icons/cook.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>All In One Recipes Cookbook</b><small>Step-by-step recipes with audio, favorites and a grocery list.</small><span class="st"><a href="https://apps.apple.com/us/app/all-in-one-recipes-cookbook/id6773658362" target="_blank" rel="noopener" aria-label="All In One Recipes Cookbook on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.hk.cookbook_app" target="_blank" rel="noopener" aria-label="All In One Recipes Cookbook on Google Play">Google Play</a><a href="https://planmytravelapp.com/cookbook-site/">Recipe site</a></span></div></li><li><img data-c="g_travel" src="home/icons/travel.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Plan My Travel</b><small>Day-by-day itineraries for 150+ cities, planned around your budget.</small><span class="st"><a href="https://apps.apple.com/us/app/plan-my-travel-itinerary/id6775488087" target="_blank" rel="noopener" aria-label="Plan My Travel on the App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=game.planmytravel.plan_my_travel" target="_blank" rel="noopener" aria-label="Plan My Travel on Google Play">Google Play</a><a href="https://planmytravelapp.com/Planmytravel-site/index.html">Travel site</a></span></div></li><li><img data-c="g_numastra" src="home/icons/numastra.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><div><b>Numastra</b><small>Daily horoscopes, astrology and numerology.</small><span class="st"><a href="https://play.google.com/store/apps/details?id=com.app.planmyday" target="_blank" rel="noopener" aria-label="Numastra on Google Play">Google Play</a><a href="https://planmytravelapp.com/numastra-site/">Numastra site</a></span></div></li></ul>
+</div></section>
 
-      <a class="app c-travel travel" href="https://publicationsholiday-design.github.io/Planmytravel-site/index.html">
-        <div class="app-figure">
-          <span class="tag t-travel">Travel</span>
-          <img src="hero-family.png" alt="Plan My Travel" loading="lazy">
-        </div>
-        <div class="app-body">
-          <h3>Plan My Travel</h3>
-          <p>Day-by-day itineraries for 150+ cities — what to see, where to stay and how to get around, costed for every budget.</p>
-          <span class="go">Plan a trip <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
+<section class="two" id="stories" aria-label="Mysteries and romance">
+<div class="night"><h2>Detective Hutch mysteries</h2><p class="lead">Short cases and full-length mysteries by Jimmy S. Read the ebooks or listen to the audiobooks. The first three are in paperback too.</p><div class="btns"><a class="btn" href="https://planmytravelapp.com/detective-hutch-site/#mysteries">See the four mysteries</a></div><ul class="stand"><li><img data-c="hutch1" src="home/covers/hutch1.webp" width="300" height="450" alt="Detective Hutch’s Most Puzzling Cases" loading="lazy" decoding="async"></li><li><img data-c="hutch2" src="home/covers/hutch2.webp" width="300" height="450" alt="Detective Hutch’s Most Suspenseful Cases" loading="lazy" decoding="async"></li><li><img data-c="hutch3" src="home/covers/hutch3.webp" width="300" height="450" alt="The Lost Detective" loading="lazy" decoding="async"></li><li><img data-c="hutch4" src="home/covers/hutch4.webp" width="300" height="450" alt="Dark Water Rising" loading="lazy" decoding="async"></li></ul></div>
+<div class="blush light"><h2>Wren Harbor sweet romance</h2><p class="lead">Six cozy love stories by Amora Hartley, set in a little Maine harbor town. Ebooks and audiobooks in English, Spanish and German.</p><div class="btns"><a class="btn" href="amora-hartley.html">See the six books</a></div><ul class="stand"><li><img data-c="wren1" src="home/covers/wren1.webp" width="300" height="450" alt="Hearts of Wren Harbor" loading="lazy" decoding="async"></li><li><img data-c="wren2" src="home/covers/wren2.webp" width="300" height="450" alt="Second Chances in Wren Harbor" loading="lazy" decoding="async"></li><li><img data-c="wren3" src="home/covers/wren3.webp" width="300" height="450" alt="Forever in Wren Harbor" loading="lazy" decoding="async"></li><li><img data-c="wren4" src="home/covers/wren4.webp" width="300" height="450" alt="Sweethearts of Wren Harbor" loading="lazy" decoding="async"></li><li><img data-c="wren5" src="home/covers/wren5.webp" width="300" height="450" alt="A Wedding in Wren Harbor" loading="lazy" decoding="async"></li><li><img data-c="wren6" src="home/covers/wren6.webp" width="300" height="450" alt="Home for Christmas in Wren Harbor" loading="lazy" decoding="async"></li></ul></div>
+</section>
 
-      <a class="app c-daily daily" href="https://publicationsholiday-design.github.io/numastra-site/">
-        <div class="app-figure">
-          <span class="tag t-daily">Daily reading</span>
-          <img src="hero-daily.png" alt="Numastra daily reading" loading="lazy">
-        </div>
-        <div class="app-body">
-          <h3>Numastra</h3>
-          <p>Real planetary positions paired with your own Life Path number, for a daily reading written for you rather than for your star sign.</p>
-          <span class="go">Read today <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="app c-hutch" href="https://publicationsholiday-design.github.io/detective-hutch-site/">
-        <div class="app-figure">
-          <span class="tag">Puzzle game</span>
-          <img src="hero-hutch.png" alt="Detective Hutch: Cryptograms" loading="lazy">
-        </div>
-        <div class="app-body">
-          <h3>Detective Hutch: Cryptograms</h3>
-          <p>
-            Every clue is written in code. Crack the cipher to read the next line of a
-            murder case and work your way to the killer — over a thousand puzzles, with
-            crosswords and word searches hidden along the way.
-          </p>
-          <span class="go">Play the game <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-    </div>
-  </section>
-
-  <!-- ========== BOOKS ========== -->
-  <section class="sec" aria-labelledby="s-books">
-    <div class="sec-head">
-      <span class="sec-emoji" aria-hidden="true">📚</span>
-      <h2 class="sec-title" id="s-books">Our books</h2>
-      <span class="sec-line" aria-hidden="true"></span>
-    </div>
-
-    <div class="shelves">
-      <a class="shelf b-mystery" href="https://planmytravelapp.com/detective-hutch-site/#mysteries">
-        <div class="shelf-figure">
-          <span class="stamp">Mystery</span>
-          <img src="book-hutch.png" alt="Detective Hutch puzzle books" loading="lazy">
-        </div>
-        <div class="shelf-body">
-          <div class="shelf-head">
-            <span class="shelf-by">Jimmy S &amp; Holiday Publications</span>
-          </div>
-          <h3>Detective Hutch books</h3>
-          <p>
-            Four mysteries to read, from short cases to the novel <em>The Lost Detective</em>,
-            and six puzzle books to solve with a pencil. Kindle, paperback, ebook and audiobook.
-          </p>
-          <span class="shelf-go">See the mysteries <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="shelf b-puzzle" href="https://www.amazon.com/stores/JIMMY-S/author/B0DSVRCYC9">
-        <div class="shelf-figure">
-          <span class="stamp puz">Puzzles</span>
-          <img src="book-jimmy.png" alt="Jimmy S puzzle and activity books" loading="lazy">
-        </div>
-        <div class="shelf-body">
-          <div class="shelf-head">
-            <span class="shelf-by">Jimmy S</span>
-          </div>
-          <h3>Puzzle &amp; activity books</h3>
-          <p>
-            Word search, sudoku, crosswords and activity books for adults and kids —
-            including the 10-book <em>Word Search Adventures</em> series.
-          </p>
-          <span class="shelf-go">Browse the shelf <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="shelf b-romance" href="amora-hartley.html">
-        <div class="shelf-figure">
-          <span class="stamp rom">Romance</span>
-          <img src="book-amora.jpg" alt="Wren Harbor Sweet Romance books by Amora Hartley" loading="lazy">
-        </div>
-        <div class="shelf-body">
-          <div class="shelf-head">
-            <span class="shelf-by">Amora Hartley</span>
-          </div>
-          <h3>Wren Harbor Sweet Romance</h3>
-          <p>
-            Cozy love stories from a little Maine harbor town where a bookshop wraps
-            every book in brown paper. Six books, as ebooks and audiobooks in
-            <em>English, Spanish and German</em>.
-          </p>
-          <span class="shelf-go">Meet the series <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-    </div>
-
-    <p class="bridge">The books have <b>hundreds more</b> — and the cases come alive in <b>Detective Hutch</b>.</p>
-  </section>
-
-
-  <!-- ========== KIDS ========== -->
-  <section class="sec" id="kids" aria-labelledby="s-kids">
-    <div class="sec-head">
-      <span class="sec-emoji" aria-hidden="true">🧒</span>
-      <h2 class="sec-title" id="s-kids">Books for kids</h2>
-      <span class="sec-line" aria-hidden="true"></span>
-    </div>
-    <p class="kids-intro">
-      Inspiring short stories for kids ages 8 to 12 by Amora Hartley. Every book has twelve
-      stories, and every story ends with a one-line lesson and a question to talk about together.
-      Ebooks and audiobooks, in English, Spanish and German.
-    </p>
-
-    <div class="shelves">
-      <a class="shelf b-kids" href="kids-stories.html#amazing-girls">
-        <div class="shelf-figure">
-          <span class="stamp kids">Girls 8-12</span>
-          <img src="kids-books.jpg" alt="The Amazing Girls short story books by Amora Hartley" loading="lazy">
-        </div>
-        <div class="shelf-body">
-          <div class="shelf-head">
-            <span class="shelf-by">Amora Hartley</span>
-          </div>
-          <h3>Amazing Girls</h3>
-          <p>
-            Six books about girls who are <em>brave, kind, curious and strong</em>,
-            with big dreams and Christmas wishes. Twelve new girls in every book,
-            from many countries.
-          </p>
-          <span class="shelf-go">See the series <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="shelf b-kids" href="kids-stories.html#inspiring-stories">
-        <div class="shelf-figure">
-          <span class="stamp kids2">Kids 8-12</span>
-          <img src="kids-books-is.jpg" alt="The Inspiring Short Stories for Kids books by Amora Hartley" loading="lazy">
-        </div>
-        <div class="shelf-body">
-          <div class="shelf-head">
-            <span class="shelf-by">Amora Hartley</span>
-          </div>
-          <h3>Inspiring Short Stories for Kids</h3>
-          <p>
-            Six books for boys and girls about being <em>honest, thankful and confident</em>,
-            working together, keeping promises and handling big feelings.
-          </p>
-          <span class="shelf-go">See the series <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-    </div>
-
-    <p class="bridge">Read them at bedtime, in the car or in class — <b>all twelve books</b> are on <a href="kids-stories.html">the kids' page</a>.</p>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="signoff">
-    <p>
-      Made with <span class="heart" aria-hidden="true">♥</span> by Holiday Publications<br>
-      Say hello — <a href="mailto:publicationsholiday@gmail.com">publicationsholiday@gmail.com</a>
-    </p>
-  
-</footer>
-
-
-  <header class="about-footer">
-    <span class="eyebrow">An independent studio</span>
-    <h1 class="brand">Holiday Publications</h1>
-    <p class="standfirst">
-      Feel-good apps and books for everyday life — recipes worth repeating,
-      trips planned to the hour, a daily reading made just for you, and a
-      detective who speaks in code. All from one small, sunny desk.
-    </p>
-    <div class="sun-divider" aria-hidden="true">☀</div>
-  </header>
-
+<section class="band kids light" id="kids"><div class="wrap">
+<h2>Short stories for kids ages 8 to 12</h2>
+<p class="lead">Every book by Amora Hartley has twelve stories. Each one ends with a short lesson and a question to talk about together.</p>
+<div class="pair">
+<a class="set" href="kids-stories.html#amazing-girls"><ul class="stand"><li><img data-c="ag1" src="home/covers/ag1.webp" width="240" height="360" alt="Brave Girls" loading="lazy" decoding="async"></li><li><img data-c="ag2" src="home/covers/ag2.webp" width="240" height="360" alt="Kind Girls" loading="lazy" decoding="async"></li><li><img data-c="ag3" src="home/covers/ag3.webp" width="240" height="360" alt="Big Dreamers" loading="lazy" decoding="async"></li><li><img data-c="ag4" src="home/covers/ag4.webp" width="240" height="360" alt="Curious Girls" loading="lazy" decoding="async"></li><li><img data-c="ag5" src="home/covers/ag5.webp" width="240" height="360" alt="Strong Girls" loading="lazy" decoding="async"></li><li><img data-c="ag6" src="home/covers/ag6.webp" width="240" height="360" alt="Christmas Wishes" loading="lazy" decoding="async"></li></ul><h3>Amazing Girls</h3><p>Girls from many countries who are brave, kind, curious and strong.</p><span>See the six books</span></a>
+<a class="set" href="kids-stories.html#inspiring-stories"><ul class="stand"><li><img data-c="is1" src="home/covers/is1.webp" width="240" height="360" alt="Honest Kids" loading="lazy" decoding="async"></li><li><img data-c="is2" src="home/covers/is2.webp" width="240" height="360" alt="Better Together" loading="lazy" decoding="async"></li><li><img data-c="is3" src="home/covers/is3.webp" width="240" height="360" alt="Thankful Hearts" loading="lazy" decoding="async"></li><li><img data-c="is4" src="home/covers/is4.webp" width="240" height="360" alt="Confident Kids" loading="lazy" decoding="async"></li><li><img data-c="is5" src="home/covers/is5.webp" width="240" height="360" alt="Count on Me" loading="lazy" decoding="async"></li><li><img data-c="is6" src="home/covers/is6.webp" width="240" height="360" alt="Big Feelings" loading="lazy" decoding="async"></li></ul><h3>Inspiring Short Stories for Kids</h3><p>Boys and girls learning to be honest, thankful and confident.</p><span>See the six books</span></a>
+</div></div></section>
 </main>
 
+<footer><div class="wrap"><div><b>Our authors</b><ul class="who">
+<li><a href="https://www.amazon.com/stores/Cullen-Cooke-Berry/author/B0FK2VM5YM" target="_blank" rel="noopener">Cullen Cooke Berry</a> writes the cookbooks</li>
+<li><a href="https://www.amazon.com/stores/JIMMY-S/author/B0DSVRCYC9" target="_blank" rel="noopener">Jimmy S</a> writes the mysteries, sudoku and word searches</li>
+<li><a href="amora-hartley.html">Amora Hartley</a> writes the romance and the kids’ stories</li>
+<li><a href="https://www.amazon.com/stores/author/B0F28R1F5G/allbooks" target="_blank" rel="noopener">Holiday Publications</a> makes puzzle and coloring books</li></ul></div>
+<div><b>Cook, Read &amp; Play</b><p>Books by Holiday Publications. Games and apps by Rhyme Puzzle Studio.</p><p><a href="mailto:publicationsholiday@gmail.com">publicationsholiday@gmail.com</a></p>
+<ul><li><a href="https://planmytravelapp.com/cookbook-site/">Free recipes</a></li><li><a href="https://planmytravelapp.com/detective-hutch-site/">Detective Hutch</a></li><li><a href="kids-stories.html">Kids’ stories</a></li><li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div></div></footer>
+
 <script>
-(function(){
-  var slides=document.querySelectorAll('#promoHero .slide');
-  var dots=document.querySelectorAll('#promoDots span');
-  var line=document.getElementById('pcLine');
-  var lines=[
-    "Plan any trip in seconds - 180+ cities worldwide",
-    "Day-by-day itineraries for every budget",
-    "Where to stay, eat & explore - all planned for you"
-  ];
-  if(!slides.length) return;
-  var i=0;
-  function show(n){
-    slides.forEach(function(sl,idx){ sl.classList.toggle('active', idx===n); });
-    dots.forEach(function(d,idx){ d.classList.toggle('on', idx===n); });
-    if(line) line.textContent = lines[n] || lines[0];
-    i=n;
-  }
-  dots.forEach(function(d,idx){ d.addEventListener('click', function(){ show(idx); }); });
-  setInterval(function(){ show((i+1)%slides.length); }, 4000);
-})();
+{
+const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const move=(el,frames,o)=>calm||!el.animate?null:el.animate(frames,o);
+
+/* the shelves: five of them take turns, two books each, until the visitor picks something */
+const SETS=[{"tab":"Cookbooks","head":"Cookbooks for everyone at your table","all":"See all 31 cookbooks","to":"#cookbooks","go":["seniors","mocktail"],"items":[{"k":"teens","i":9,"t":"Life Skills Cookbook for Teens","by":"By Cullen Cooke Berry","d":"34 easy recipes for home alone, family night, friends, dorm life and camp.","u":"https://www.amazon.com/dp/B0HQTM2Y8X","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"appetizer","i":9,"t":"Appetizer Recipes Cookbook","by":"By Cullen Cooke Berry","d":"More than 100 party snacks and appetizers.","u":"https://www.amazon.com/dp/B0FNJW7BJ4","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"seniors","i":11,"t":"Easy Large Print Cookbook for Seniors","by":"By Cullen Cooke Berry","d":"40 small-batch comfort food recipes for one or two, in big, clear print.","u":"https://www.amazon.com/dp/B0HMNSGKFS","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":388},{"k":"cooke","i":9.6,"t":"Detective Cooke Adventures Recipes Cookbook","by":"By Cullen Cooke Berry","d":"36 easy recipes and 12 funny food mysteries. The clue is always in the food.","u":"https://www.amazon.com/dp/B0HY525P5P","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":480},{"k":"mocktail","i":11,"t":"Mocktail Recipe Book","by":"By Cullen Cooke Berry","d":"Easy alcohol-free drinks for every day, with a Dry January challenge.","u":"https://www.amazon.com/dp/B0HV29LH4M","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":388},{"k":"beginners","i":9,"t":"Cooking for Beginners","by":"By Cullen Cooke Berry","d":"Step-by-step recipes that build confidence, one easy meal at a time.","u":"https://www.amazon.com/dp/B0FK21LPVK","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"slow","i":11,"t":"Slow Cooker Recipes Cookbook for Seniors","by":"By Cullen Cooke Berry","d":"36 cozy soups and slow cooker meals in large print, with freezer tips.","u":"https://www.amazon.com/dp/B0HX1XKD8S","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":400},{"k":"drymix","i":10,"t":"Dry Mix Pantry Recipes Cookbook","by":"By Cullen Cooke Berry","d":"100 jar mixes for one or two. Make them once and use them all month.","u":"https://www.amazon.com/dp/B0HY3DF1WH","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":480},{"k":"soccer","i":9,"t":"Soccer Game Day Recipes","by":"By Cullen Cooke Berry","d":"30 themed party recipes with soccer trivia and jokes.","u":"https://www.amazon.com/dp/B0HMFBW14L","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"airfryer","i":11,"t":"Air Fryer Recipes Cookbook for Seniors","by":"By Cullen Cooke Berry","d":"36 quick, easy meals for one or two in large print, with time charts.","u":"https://www.amazon.com/dp/B0HT8C6K3S","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":388}]},{"tab":"Puzzle books","head":"Puzzle books for a quiet hour","all":"See all puzzle books","to":"#puzzles","go":["pz_sen","pz_med"],"items":[{"k":"pz_easy","i":9,"t":"100+ Sudoku Puzzles, All Easy","by":"By Jimmy S","d":"A gentle start, with every solution included.","u":"https://www.amazon.com/dp/B0DXL7CTRC","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"pz_med","i":11,"t":"250+ Sudoku Puzzles, All Medium","by":"By Jimmy S","d":"A steady challenge for adults and teens, solutions included.","u":"https://www.amazon.com/dp/B0DY198RWL","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":388},{"k":"pz_uni","i":9,"t":"Unicorns in Space with Dogs Word Search","by":"By Jimmy S","d":"50+ themed word searches in an easy-to-read format.","u":"https://www.amazon.com/dp/B0DZJ2P2FG","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"pz_sen","i":9,"t":"Puzzle Book for Seniors and Adults","by":"By Holiday Publications","d":"90+ word searches, crosswords, sudoku and more.","u":"https://www.amazon.com/dp/B0F7XXPGYL","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"pz_hard","i":11,"t":"500+ Sudoku Puzzles, All Hard","by":"By Jimmy S","d":"For people who finish the newspaper one too quickly.","u":"https://www.amazon.com/dp/B0DY18SDFN","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":388},{"k":"pz_spring","i":9,"t":"Detective Hutch’s Springtime Killer Case","by":"By Holiday Publications","d":"75+ cryptograms, crosswords and word scrambles in one spring whodunit.","u":"https://www.amazon.com/dp/B0GLGT3M3Y","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":450},{"k":"pz_xmas","i":11,"t":"The Christmas Puzzle Book: Jewel Thief","by":"By Holiday Publications","d":"75+ cryptograms, word searches and crosswords to catch a thief.","u":"https://www.amazon.com/dp/B0G298CKJG","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":388},{"k":"pz_color","i":11,"t":"Coloring Book for Kids","by":"By Holiday Publications","d":"50+ coloring pages with rhymed riddles and mazes.","u":"https://www.amazon.com/dp/B0FHWH548B","l":"Buy on Amazon","u2":"","l2":"","w":300,"h":388}]},{"tab":"Games","dark":1,"head":"Word and number games for your phone","all":"","to":"#games","go":["g_hutch","g_match"],"items":[{"k":"g_wordtap","i":8,"t":"Word Tap","by":"By Rhyme Puzzle Studio","d":"Tap the letters to form words.","u":"https://apps.apple.com/us/app/word-tap-form-letters/id6785185769","l":"App Store","u2":"https://play.google.com/store/apps/details?id=com.game.word_tap","l2":"Google Play","w":1,"h":1},{"k":"g_match","i":8,"t":"Match Craft","by":"By Rhyme Puzzle Studio","d":"Swipe logic puzzles and math fun.","u":"https://apps.apple.com/us/app/match-craft-brain-puzzles/id6774919992","l":"App Store","u2":"https://play.google.com/store/apps/details?id=com.gaming.symbo_match","l2":"Google Play","w":1,"h":1},{"k":"g_hutch","i":8,"t":"Detective Hutch","by":"By Rhyme Puzzle Studio","d":"Solve 24 detective cases by cracking coded clues.","u":"https://apps.apple.com/us/app/detective-hutch-cryptograms/id6771742540","l":"App Store","u2":"https://play.google.com/store/apps/details?id=com.hutch.crypto_hutch","l2":"Google Play","w":1,"h":1},{"k":"g_rhyme","i":8,"t":"Rhyme Puzzles","by":"By Rhyme Puzzle Studio","d":"Rhymed crosswords and linked letters.","u":"https://apps.apple.com/us/app/rhyme-puzzles-word-connect/id6773247618","l":"App Store","u2":"https://play.google.com/store/apps/details?id=com.teji.crossword_app","l2":"Google Play","w":1,"h":1},{"k":"g_wordpool","i":8,"t":"Word Pool","by":"By Rhyme Puzzle Studio","d":"Tilt, roll and spell.","u":"https://apps.apple.com/us/app/word-pool-find-letters/id6774285607","l":"App Store","u2":"https://play.google.com/store/apps/details?id=com.game.word_pool","l2":"Google Play","w":1,"h":1},{"k":"g_wordflow","i":8,"t":"Word Flow","by":"By Rhyme Puzzle Studio","d":"Connect letters to make words.","u":"https://play.google.com/store/apps/details?id=com.wordflow.game","l":"Google Play","u2":"","l2":"","w":1,"h":1}]},{"tab":"Mysteries and romance","dark":1,"head":"Mysteries and romance to get lost in","all":"See all ten books","to":"#stories","go":["hutch3","wren1"],"items":[{"k":"hutch1","i":9,"t":"Detective Hutch’s Most Puzzling Cases","by":"By Jimmy S","d":"Eight fair-play cases, with every clue in plain sight.","u":"https://planmytravelapp.com/detective-hutch-site/most-puzzling-cases.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"hutch2","i":9,"t":"Detective Hutch’s Most Suspenseful Cases","by":"By Jimmy S","d":"Ten short stories from the city’s richest streets.","u":"https://planmytravelapp.com/detective-hutch-site/most-suspenseful-cases.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"hutch3","i":9,"t":"The Lost Detective","by":"By Jimmy S","d":"Three women vanished eight years ago. Now a fourth is gone.","u":"https://planmytravelapp.com/detective-hutch-site/the-lost-detective.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"hutch4","i":9,"t":"Dark Water Rising","by":"By Jimmy S","d":"Four storm deaths, two hurricanes and five days to stop the next one.","u":"https://planmytravelapp.com/detective-hutch-site/dark-water-rising.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"wren1","i":9,"t":"Hearts of Wren Harbor","by":"By Amora Hartley","d":"Hazel plans to sell her grandmother’s bookshop. Then she meets Theo.","u":"amora-hartley.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"wren2","i":9,"t":"Second Chances in Wren Harbor","by":"By Amora Hartley","d":"A letter from 1968, a summer of rowboats and a job offer far away.","u":"amora-hartley.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"wren3","i":9,"t":"Forever in Wren Harbor","by":"By Amora Hartley","d":"A Christmas Eve blizzard and a question asked the right way.","u":"amora-hartley.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"wren4","i":9,"t":"Sweethearts of Wren Harbor","by":"By Amora Hartley","d":"Lark sells books. Miles opens a luxury hotel right next door.","u":"amora-hartley.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"wren5","i":9,"t":"A Wedding in Wren Harbor","by":"By Amora Hartley","d":"Walter is eighty-four, and Rosalind has finally said yes.","u":"amora-hartley.html","l":"See this book","u2":"","l2":"","w":300,"h":450},{"k":"wren6","i":9,"t":"Home for Christmas in Wren Harbor","by":"By Amora Hartley","d":"Eighty-three days to save the land under Theo’s boathouse.","u":"amora-hartley.html","l":"See this book","u2":"","l2":"","w":300,"h":450}]},{"tab":"Kids’ stories","head":"Short stories for kids ages 8 to 12","all":"See all twelve books","to":"kids-stories.html","go":["ag1","is2"],"items":[{"k":"ag1","i":9,"t":"Brave Girls","by":"By Amora Hartley","d":"Twelve girls feel scared and do the brave thing anyway.","u":"kids-stories.html#amazing-girls","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"ag2","i":9,"t":"Kind Girls","by":"By Amora Hartley","d":"Twelve stories about friendship and small kind things.","u":"kids-stories.html#amazing-girls","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"ag3","i":9,"t":"Big Dreamers","by":"By Amora Hartley","d":"Twelve girls chase big goals, one try at a time.","u":"kids-stories.html#amazing-girls","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"ag4","i":9,"t":"Curious Girls","by":"By Amora Hartley","d":"Fossils, robots, pond water and stars.","u":"kids-stories.html#amazing-girls","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"ag5","i":9,"t":"Strong Girls","by":"By Amora Hartley","d":"Running, swimming, surfing and getting back up.","u":"kids-stories.html#amazing-girls","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"ag6","i":9,"t":"Christmas Wishes","by":"By Amora Hartley","d":"Twelve Christmas stories from twelve countries.","u":"kids-stories.html#amazing-girls","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"is1","i":9,"t":"Honest Kids","by":"By Amora Hartley","d":"Twelve honest choices when nobody would ever know.","u":"kids-stories.html#inspiring-stories","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"is2","i":9,"t":"Better Together","by":"By Amora Hartley","d":"A sandcastle, a mural and a snow fort too big for one.","u":"kids-stories.html#inspiring-stories","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"is3","i":9,"t":"Thankful Hearts","by":"By Amora Hartley","d":"Twelve kids notice how much they already have.","u":"kids-stories.html#inspiring-stories","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"is4","i":9,"t":"Confident Kids","by":"By Amora Hartley","d":"Who they are is already good enough.","u":"kids-stories.html#inspiring-stories","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"is5","i":9,"t":"Count on Me","by":"By Amora Hartley","d":"What it means to be someone people can count on.","u":"kids-stories.html#inspiring-stories","l":"See this book","u2":"","l2":"","w":240,"h":360},{"k":"is6","i":9,"t":"Big Feelings","by":"By Amora Hartley","d":"Every feeling is okay, even the big ones.","u":"kids-stories.html#inspiring-stories","l":"See this book","u2":"","l2":"","w":240,"h":360}]}];
+const small=k=>{const x=document.querySelector('main section:not(#counter) img[data-c="'+k+'"]'); return x.getAttribute('src')};
+const large=k=>k.startsWith('g_')?'home/icons/'+k.slice(2)+'-big.webp':'home/covers/'+k+'-big.webp';
+const shelf=$('shelf'), vol=$('vol'), pi=$('pi'), tabs=[...$('tabs').children], pick=$('pick');
+const REST='rotateY(-27deg) rotateX(3deg)', EASE='cubic-bezier(.3,.7,.25,1)';
+let set=0, cur='seniors', playing=!calm, turn=0, job=0, clock=null;
+const btnOf=k=>shelf.querySelector('[data-k="'+k+'"]');
+function mark(){shelf.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===cur)); const li=btnOf(cur).parentNode; shelf.scrollTo({left:li.offsetLeft-shelf.offsetLeft-(shelf.clientWidth-li.offsetWidth)/2,behavior:calm?'auto':'smooth'})}
+function fill(d){
+  const S=SETS[set], app=d.k.startsWith('g_');
+  pi.src=small(d.k);
+  const big=new Image(); big.onload=()=>{if(cur===d.k)pi.src=big.src}; big.src=large(d.k);
+  vol.classList.toggle('app',app); vol.style.setProperty('--h',d.i); vol.style.setProperty('--r',d.w+'/'+d.h);
+  $('pt').textContent=d.t; $('pb').textContent=d.by; $('pd').textContent=d.d;
+  const link=(a,h)=>{a.href=h; if(/^https?:/.test(h)&&!/planmytravelapp/.test(h)){a.target='_blank'}else a.removeAttribute('target')};
+  link($('pa'),d.u); link($('pl'),d.u); $('pa').textContent=d.l;
+  const z=$('pz'); link(z,d.u2||S.to); z.textContent=d.l2||S.all; z.hidden=!z.textContent; z.classList.toggle('keep',!!d.l2);
+}
+function take(k){
+  if(k===cur)return;
+  const b=btnOf(k), from=b.querySelector('img').getBoundingClientRect();
+  cur=k; mark(); fill(SETS[set].items.find(x=>x.k===k));
+  const box=$('pl').getBoundingClientRect();
+  const dx=from.left+from.width/2-box.left-box.width/2, dy=from.top+from.height/2-box.top-box.height/2, s=from.height/box.height;
+  move(vol,[{transform:`translate(${dx}px,${dy}px) scale(${s}) rotateY(0deg)`},{transform:`translate(${dx*.75}px,${dy-70}px) scale(${s*1.1}) rotateY(12deg)`,offset:.3},{transform:REST}],{duration:720,easing:EASE});
+}
+async function show(n,k){
+  const my=++job, S=SETS[n];
+  const out=[...shelf.children].map((li,i)=>move(li,[{transform:'none'},{transform:'translateY(112%)'}],{duration:220,delay:i*14,easing:'ease-in',fill:'forwards'}));
+  const gone=move(vol,[{transform:REST,opacity:1},{transform:'translateX(-90px) rotateY(-80deg)',opacity:0}],{duration:300,easing:'ease-in',fill:'forwards'});
+  move($('ph'),[{opacity:1},{opacity:0}],{duration:220}); move(pick,[{opacity:1},{opacity:0}],{duration:220});
+  tabs.forEach((t,i)=>t.setAttribute('aria-pressed',i===n));
+  const t=tabs[n], bar=$('tabs'); bar.scrollTo({left:t.offsetLeft-bar.offsetLeft,behavior:calm?'auto':'smooth'});
+  if(gone)await Promise.all([gone,...out].filter(Boolean).map(a=>a.finished.catch(()=>0)));
+  if(my!==job)return;
+  set=n; cur=k||S.go[0]; $('counter').classList.toggle('dark',!!S.dark);
+  shelf.className=S.items[0].k.startsWith('g_')?'apps':'';
+  shelf.innerHTML=S.items.map(d=>`<li style="--h:${d.i}"><button type="button" data-k="${d.k}"><img src="${small(d.k)}" alt=""></button></li>`).join('');
+  S.items.forEach(d=>btnOf(d.k).setAttribute('aria-label',d.t)); mark();
+  $('ph').textContent=S.head; fill(S.items.find(x=>x.k===cur)); if(gone)gone.cancel();
+  [...shelf.children].forEach((li,i)=>move(li,[{transform:'translateY(112%)'},{transform:'none'}],{duration:420,delay:i*40,easing:EASE,fill:'backwards'}));
+  move(vol,[{transform:'translateX(130px) rotateY(50deg)',opacity:0},{transform:REST,opacity:1}],{duration:620,easing:EASE});
+  [$('ph'),pick].forEach((x,i)=>move(x,[{opacity:0,transform:'translateX(28px)'},{opacity:1,transform:'none'}],{duration:420,delay:i*90,easing:EASE,fill:'backwards'}));
+}
+/* the bar under the open tab is the clock */
+function tick(from){
+  if(clock)clock.cancel();
+  if(!playing)return;
+  clock=tabs[set].querySelector('i').animate([{transform:`scaleX(${turn/2})`},{transform:`scaleX(${(turn+1)/2})`}],{duration:5200,fill:'forwards'});
+  clock.onfinish=async()=>{
+    if(turn===0){turn=1; take(SETS[set].go[1]); tick()}
+    else{turn=0; const n=(set+1)%SETS.length; clock.cancel(); await show(n); tick()}
+  };
+  hold();
+}
+const why=new Set(), hold=()=>{if(clock&&clock.playState!=='finished')why.size?clock.pause():clock.play()};
+const wait=(w,on)=>{on?why.add(w):why.delete(w); hold()};
+function setPlay(on){
+  playing=on; pick.setAttribute('aria-live',on?'off':'polite');
+  $('st').textContent=on?'Pause':'Play'; $('stop').setAttribute('aria-label',on?'Pause the rotating shelves':'Play the rotating shelves');
+  $('ic').setAttribute('d',on?'M3 2h4v14H3zM11 2h4v14h-4z':'M4 2l12 7-12 7z');
+  if(on){turn=0; tick()} else if(clock){clock.cancel(); clock=null}
+}
+$('stop').addEventListener('click',()=>setPlay(!playing));
+$('tabs').addEventListener('click',ev=>{const b=ev.target.closest('button'); if(b){setPlay(false); if(+b.dataset.n!==set)show(+b.dataset.n)}});
+shelf.addEventListener('click',ev=>{const b=ev.target.closest('button'); if(b){setPlay(false); take(b.dataset.k)}});
+shelf.addEventListener('touchstart',()=>{if(playing)setPlay(false)},{passive:true});
+const box=$('counter'), hover=matchMedia('(hover:hover)').matches;
+if(hover)[document.querySelector('.hero'),shelf].forEach((x,i)=>{x.addEventListener('pointerenter',()=>wait('over'+i,true)); x.addEventListener('pointerleave',()=>wait('over'+i,false))});
+box.addEventListener('focusin',ev=>{if(ev.target.matches(':focus-visible')&&ev.target.id!=='stop')wait('focus',true)}); box.addEventListener('focusout',()=>wait('focus',false));
+document.addEventListener('visibilitychange',()=>wait('hidden',document.hidden));
+new IntersectionObserver(es=>wait('away',!es[0].isIntersecting),{threshold:.25}).observe(box);
+let sx=null; const st=$('stage');
+st.addEventListener('touchstart',ev=>{sx=ev.touches[0].clientX},{passive:true});
+st.addEventListener('touchend',ev=>{const d=ev.changedTouches[0].clientX-sx; if(Math.abs(d)>50){setPlay(false); show((set+(d<0?1:SETS.length-1))%SETS.length)}});
+if(!calm&&hover){
+  st.addEventListener('pointermove',ev=>{const r=st.getBoundingClientRect(); vol.style.setProperty('--ry',(-27+((ev.clientX-r.left)/r.width-.5)*34)+'deg'); vol.style.setProperty('--rx',(3-((ev.clientY-r.top)/r.height-.5)*14)+'deg')});
+  st.addEventListener('pointerleave',()=>{vol.style.removeProperty('--ry');vol.style.removeProperty('--rx')});
+}
+mark(); setPlay(playing);
+
+/* the cookbook finder */
+const cards=[...$('books').children], chips=[...document.querySelectorAll('.chips button')], more=$('more');
+let group='all', open=false;
+const first=()=>innerWidth<=700?8:innerWidth<=1000?8:12;
+function draw(animate){
+  const was=new Map(cards.filter(c=>!c.hidden).map(c=>[c,c.getBoundingClientRect()]));
+  let n=0;
+  cards.forEach(c=>{const fits=group==='all'||c.dataset.g.split(' ').includes(group); c.hidden=!fits||(group==='all'&&!open&&n>=first()); if(fits)n++});
+  more.hidden=!(group==='all'&&!open);
+  if(animate)cards.filter(c=>!c.hidden).forEach(c=>{
+    const a=was.get(c), b=c.getBoundingClientRect();
+    if(a)move(c,[{transform:`translate(${a.left-b.left}px,${a.top-b.top}px)`},{transform:'none'}],{duration:420,easing:'cubic-bezier(.3,.7,.25,1)'});
+    else move(c.querySelector('img'),[{transform:'translateY(-60px)',opacity:0},{transform:'none',opacity:1}],{duration:360,easing:'ease-in'});
+  });
+}
+chips.forEach(b=>b.addEventListener('click',()=>{group=b.dataset.g; chips.forEach(x=>x.setAttribute('aria-pressed',x===b)); draw(true)}));
+more.addEventListener('click',()=>{open=true; draw(true)});
+draw(false);
+
+/* one line from Detective Hutch */
+const PLAIN='THE COOK DID IT', KEY={T:'M',H:'Q',E:'X',C:'B',O:'F',K:'R',D:'W',I:'A'};
+const got=new Set(['E','D']), wrong={}; let sel=null;
+const code=$('code'), keys=$('keys'), say=$('say');
+code.innerHTML=PLAIN.split(' ').map(w=>'<div class="word">'+[...w].map(c=>`<button type="button" class="cell" data-c="${c}"><b></b><span>${KEY[c]}</span></button>`).join('')+'</div>').join('');
+keys.innerHTML=[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(l=>`<button type="button" data-l="${l}">${l}</button>`).join('');
+const cells=[...code.querySelectorAll('.cell')];
+const next=()=>{const c=cells.find(x=>!got.has(x.dataset.c)); return c?c.dataset.c:null};
+function paint(){
+  cells.forEach(x=>{const c=x.dataset.c, ok=got.has(c); x.classList.toggle('ok',ok); x.classList.toggle('on',c===sel); x.querySelector('b').textContent=ok?c:''; x.setAttribute('aria-label',ok?c+', solved':'Code letter '+KEY[c]+(c===sel?', selected':'')); x.disabled=ok});
+  keys.querySelectorAll('button').forEach(b=>b.disabled=!sel||got.has(b.dataset.l)||(wrong[sel]||'').includes(b.dataset.l));
+}
+function solve(c){
+  got.add(c); sel=next(); paint();
+  cells.filter(x=>x.dataset.c===c).forEach((x,i)=>move(x.querySelector('b'),[{transform:'rotateX(90deg)'},{transform:'none'}],{duration:260,delay:i*70,fill:'backwards'}));
+  if(!sel){say.textContent='Case closed: the cook did it. Detective Hutch has 3,700+ more coded clues waiting.'; $('hint').hidden=true; $('won').hidden=false;
+    cells.forEach((x,i)=>move(x,[{transform:'none'},{transform:'translateY(-16px)'},{transform:'none'}],{duration:420,delay:250+i*45}))}
+  else say.textContent=c+' is right. '+(got.size===7?'One letter to go.':'Keep going.');
+}
+function guess(l){
+  if(!sel||got.has(l))return;
+  if(l===sel)return solve(l);
+  wrong[sel]=(wrong[sel]||'')+l; paint(); say.textContent='Not '+l+'. Try another letter for '+KEY[sel]+'.';
+  cells.filter(x=>x.dataset.c===sel).forEach(x=>move(x,[0,-6,6,-4,0].map(v=>({transform:`translateX(${v}px)`})),{duration:260}));
+}
+code.addEventListener('click',ev=>{const x=ev.target.closest('.cell'); if(x&&!got.has(x.dataset.c)){sel=x.dataset.c; paint()}});
+keys.addEventListener('click',ev=>{const b=ev.target.closest('button'); if(b)guess(b.dataset.l)});
+$('games').addEventListener('keydown',ev=>{if(/^[a-z]$/i.test(ev.key)&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey)guess(ev.key.toUpperCase())});
+$('hint').addEventListener('click',()=>{if(sel)solve(sel)});
+sel=next(); paint();
+}
 </script>
 </body>
 </html>
