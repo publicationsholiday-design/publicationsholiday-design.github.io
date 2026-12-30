@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Amora Hartley — Wren Harbor Sweet Romance | Holiday Publications</title>
+<title>Amora Hartley — Wren Harbor Sweet Romance | Cook, Read &amp; Play</title>
 <meta name="description" content="Wren Harbor Sweet Romance by Amora Hartley: six cozy small-town short-story collections set in a little Maine harbor town. Ebooks and audiobooks in English, Spanish and German on Google Play.">
 <link rel="canonical" href="https://planmytravelapp.com/amora-hartley.html">
 <meta property="og:type" content="website">
@@ -12,9 +12,6 @@
 <meta property="og:image" content="https://planmytravelapp.com/book-amora.jpg">
 <meta name="robots" content="index, follow">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 
 <style>
   :root{
@@ -115,11 +112,71 @@
 
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel="preload" href="home/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<style id="crp-theme">
+@font-face{font-family:Gabarito;src:url(home/fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Atkinson;src:url(home/fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Atkinson;src:url(home/fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Digits;src:url(home/fonts/digits-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+30-39}
+@font-face{font-family:Digits;src:url(home/fonts/digits-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+30-39}
+.crp-top{background:#fff;border-bottom:3px solid #2046C8}
+.crp-top>div{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:8px 24px;min-height:62px}
+.crp-brand{font:850 25px/1 Gabarito,"Trebuchet MS",system-ui,sans-serif;color:#2046C8;text-decoration:none;white-space:nowrap}
+.crp-top nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.crp-top nav::-webkit-scrollbar{display:none}
+.crp-top nav a{flex:none;padding:10px;font:400 16px/1.2 Digits,Atkinson,Verdana,system-ui,sans-serif;color:#14204D;text-decoration:none;border-radius:8px;white-space:nowrap}
+.crp-top nav a:hover{background:#FFF2BF}
+.crp-top nav a[aria-current]{font-weight:700;color:#2046C8}
+@media(max-width:900px){.crp-top>div{flex-wrap:wrap;gap:0;padding-top:13px}.crp-top nav{margin:3px -20px 0;padding:0 10px;width:calc(100% + 40px)}}
+/* Cook, Read & Play look */
+:root{--cobalt:#2046C8;--deep:#14204D;--butter:#FFD33D;--ink:#14204D;--ink-soft:#454F78;--cream:#fff;--card:#fff;--line:#D5DCF3;
+  --display:Gabarito,"Trebuchet MS",system-ui,sans-serif;--body:Digits,Atkinson,Verdana,system-ui,sans-serif;--radius:12px;--shadow:none;--shadow-hover:none;--dusk:#14204D;--plum:#2046C8;--rose:#2046C8;--rose-deep:#14204D;--blush:#FFDCD6;--gold:#2046C8;--band:#FFDCD6}
+body{background:#fff;padding:0;overflow-x:clip}
+.sheet{padding:0 20px}
+.hero{margin-top:0;padding:clamp(30px,5vw,56px) 0;background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+.hero h1{font-weight:850;font-size:clamp(2.5rem,6vw,4rem);line-height:1.02;color:var(--deep);letter-spacing:-.015em}
+.byline{color:var(--deep);font-size:1.1rem}
+.lede{color:var(--deep);font-size:1.15rem}
+.welcome{border-left:0;border-radius:12px;background:#fff;box-shadow:none}
+.welcome p{font-family:var(--body);font-style:normal;font-weight:400;font-size:1.05rem}
+.facts span{background:#fff;border:0;border-radius:8px;color:var(--deep);font-size:.95rem;font-weight:700}
+.hero-art{border-radius:12px}
+.jump a{background:var(--cobalt);border-radius:10px;font:750 1.05rem/1.2 var(--display);padding:.8rem 1.2rem}
+.jump a:hover{background:var(--deep)}
+.series-head h2,.parents h2,.about h2{font-weight:800;font-size:clamp(1.8rem,4vw,2.4rem);color:var(--deep)}
+.series-head p{font-size:1.05rem}
+.langs{background:#EEF1FB;border-radius:10px;box-shadow:none}
+.langs button{border-radius:8px;font-family:var(--display);font-weight:700;font-size:1rem}
+.langs button[aria-selected="true"]{background:var(--cobalt)}
+.book{border:2px solid var(--line);box-shadow:none}
+.book:hover{transform:none;box-shadow:none}
+.cover{background:var(--band);border-bottom:7px solid var(--cobalt)}
+.cover img{box-shadow:none;border-radius:2px 2px 0 0}
+.num{color:var(--cobalt);font-size:.95rem;font-weight:700}
+.book h3{color:var(--deep);font-weight:750;font-size:1.5rem;line-height:1.1}
+.sub,.meta,.fmt,.store{font-size:.95rem;font-weight:400}
+.fmt{font-weight:700}
+.hook{font-size:1.02rem}
+.sale{background:var(--butter);color:var(--deep);border-radius:8px;font-size:.95rem;font-weight:700}
+.buy a{border-radius:8px;font:700 .98rem/1.2 var(--display);padding:.6rem .85rem}
+.buy a.eb{background:var(--cobalt);color:#fff}.buy a.eb:hover{background:var(--deep)}
+.buy a.ab{background:#EEF1FB;color:var(--deep)}.buy a.ab:hover{background:var(--line)}
+.buy .soon{border-radius:8px;border-color:var(--line);font-size:.95rem}
+.parents,.about{border:2px solid var(--line);box-shadow:none;border-radius:12px}
+.cols h3{color:var(--deep);font-family:var(--display);font-size:1.2rem}
+.cols p{font-size:1.02rem}
+.next b{color:var(--deep)}
+footer{margin-top:clamp(2.5rem,6vw,4rem);padding:38px 0;border:0;background:var(--cobalt);box-shadow:0 0 0 100vmax var(--cobalt);clip-path:inset(0 -100vmax);color:#fff}
+footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+footer p{color:#fff}
+:focus-visible{outline-color:var(--cobalt)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
+<!-- link to the main site -->
+<div class="crp-top"><div><a class="crp-brand" href="https://planmytravelapp.com/">Cook, Read &amp; Play</a><nav aria-label="Cook, Read &amp; Play"><a href="https://planmytravelapp.com/#cookbooks">Cookbooks</a><a href="https://planmytravelapp.com/#puzzles">Puzzle books</a><a href="https://planmytravelapp.com/#games">Games</a><a href="https://planmytravelapp.com/#apps">Apps</a><a href="https://planmytravelapp.com/#stories" aria-current="true">Mysteries and romance</a><a href="https://planmytravelapp.com/#kids">Kids</a></nav></div></div>
 <main class="sheet">
-
-  <a class="back" href="./">← Cook, Read &amp; Play</a>
 
   <section class="hero" aria-labelledby="author-h">
     <div>
@@ -451,7 +508,7 @@
 
   <!-- Apple Books IDs not live yet (add an Apple Books button when live): EN4 6844229985, EN5 6844241395, EN6 6844255892, ES4 6844268005, ES5 6844277655, ES6 6844287376, DE1 6843987184, DE2 6843988132, DE3 6843989140, DE4 6844296102, DE5 6844306498, DE6 6844314885 -->
   <footer>
-    <p>An imprint of <a href="./">Holiday Publications</a><br>
+    <p>Part of <a href="./">Cook, Read &amp; Play</a>: cookbooks, puzzles, games and more.<br>Books by Holiday Publications.<br>
     Say hello — <a href="mailto:publicationsholiday@gmail.com">publicationsholiday@gmail.com</a></p>
   </footer>
 

@@ -22,8 +22,33 @@
   .box p:last-child { margin-bottom: 0; }
   footer { margin-top: 40px; color: var(--muted); font-size: 0.9rem; }
 </style>
+<style id="crp-theme">
+@font-face{font-family:Gabarito;src:url(home/fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Atkinson;src:url(home/fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Atkinson;src:url(home/fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Digits;src:url(home/fonts/digits-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+30-39}
+@font-face{font-family:Digits;src:url(home/fonts/digits-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+30-39}
+.crp-top{background:#fff;border-bottom:3px solid #2046C8}
+.crp-top>div{max-width:1240px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:8px 24px;min-height:62px}
+.crp-brand{font:850 25px/1 Gabarito,"Trebuchet MS",system-ui,sans-serif;color:#2046C8;text-decoration:none;white-space:nowrap}
+.crp-top nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.crp-top nav::-webkit-scrollbar{display:none}
+.crp-top nav a{flex:none;padding:10px;font:400 16px/1.2 Digits,Atkinson,Verdana,system-ui,sans-serif;color:#14204D;text-decoration:none;border-radius:8px;white-space:nowrap}
+.crp-top nav a:hover{background:#FFF2BF}
+.crp-top nav a[aria-current]{font-weight:700;color:#2046C8}
+@media(max-width:900px){.crp-top>div{flex-wrap:wrap;gap:0;padding-top:13px}.crp-top nav{margin:3px -20px 0;padding:0 10px;width:calc(100% + 40px)}}
+/* Cook, Read & Play look */
+:root{--text:#14204D;--muted:#454F78;--accent:#2046C8;--navy:#14204D;--line:#D5DCF3;--panel:#EEF1FB}
+body{font-family:Digits,Atkinson,Verdana,system-ui,sans-serif;font-size:17px}
+h1,h2,h3{font-family:Gabarito,"Trebuchet MS",system-ui,sans-serif}
+h1{font-weight:850;font-size:2.3rem;line-height:1.05}
+h2{font-size:1.4rem;font-weight:750;color:#14204D}
+main a{color:#2046C8}
+</style>
 </head>
 <body>
+<!-- link to the main site -->
+<div class="crp-top"><div><a class="crp-brand" href="https://planmytravelapp.com/">Cook, Read &amp; Play</a><nav aria-label="Cook, Read &amp; Play"><a href="https://planmytravelapp.com/#cookbooks">Cookbooks</a><a href="https://planmytravelapp.com/#puzzles">Puzzle books</a><a href="https://planmytravelapp.com/#games">Games</a><a href="https://planmytravelapp.com/#apps">Apps</a><a href="https://planmytravelapp.com/#stories">Mysteries and romance</a><a href="https://planmytravelapp.com/#kids">Kids</a></nav></div></div>
 <header><div>
   <h1>Plan My Travel - Help &amp; Support</h1>
   <p>Day-by-day travel plans for 150+ cities</p>
