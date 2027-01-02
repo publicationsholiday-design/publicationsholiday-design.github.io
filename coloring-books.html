@@ -109,12 +109,26 @@ footer :focus-visible{outline-color:var(--butter)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style id="shop-btn">
+@keyframes shopglow{0%,55%,100%{box-shadow:0 0 0 0 rgba(255,211,61,.9)}75%{box-shadow:0 0 0 9px rgba(255,211,61,0)}}
+.top ul{align-items:center}
+.top li a.shop,.crp-top nav a.crp-shop{background:#FFD33D;color:#14204D;font:750 17px/1.2 Gabarito,"Trebuchet MS",system-ui,sans-serif;padding:11px 14px;margin-left:6px;border-radius:8px;animation:shopglow 2.6s ease-in-out infinite}
+.top li a.shop:hover,.crp-top nav a.crp-shop:hover{background:#FFD33D;text-decoration:underline}
+.shop span,.crp-shop span{display:inline-block;background:#14204D;color:#fff;border-radius:5px;padding:2px 7px;margin-left:4px;font-size:15px}
+.crp-top nav{align-items:center;padding-block:8px}
+@media(min-width:1001px){.top .wrap{gap:14px}.top ul{gap:0}.top li a{font-size:16.5px;padding-inline:9px}.brand small{display:none}}
+@media(min-width:1001px) and (max-width:1240px){.top .wrap{gap:10px}.top li a{font-size:15.5px;padding-inline:6px}.brand{font-size:23px}}
+@media(max-width:1000px){.top ul{padding-block:8px 11px}.top li.shopli{order:-1;margin:0 8px 0 4px}.top li a.shop{margin-left:0}}
+@media(max-width:1080px){.crp-top nav a.crp-shop{order:-1;margin:0 8px 0 4px}}
+@media(min-width:1001px) and (max-width:1070px){.top li a.shop{font-size:15px;padding-inline:8px;margin-left:2px}.shop span{font-size:13px;padding-inline:5px}}
+@media(prefers-reduced-motion:reduce){.shop,.crp-shop{animation:none!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#free">Skip to the free pages</a>
 <header class="top"><nav class="wrap" aria-label="Main">
 <a class="brand" href="./">Cook, Read &amp; Play</a>
-<ul><li><a href="./#cookbooks">Cookbooks</a></li><li><a href="./#puzzles">Puzzle books</a></li><li><a href="coloring-books.html" aria-current="page">Coloring</a></li><li><a href="./#games">Games</a></li><li><a href="./#apps">Apps</a></li><li><a href="./#stories">Mysteries and romance</a></li><li><a href="./#kids">Kids</a></li></ul>
+<ul><li><a href="./#cookbooks">Cookbooks</a></li><li><a href="./#puzzles">Puzzle books</a></li><li><a href="coloring-books.html" aria-current="page">Coloring</a></li><li><a href="./#games">Games</a></li><li><a href="./#apps">Apps</a></li><li><a href="./#stories">Mysteries and romance</a></li><li><a href="./#kids">Kids</a></li><li class="shopli"><a class="shop" href="store.html">PDF store <span>new</span></a></li></ul>
 </nav></header>
 <main>
 
@@ -134,6 +148,7 @@ footer :focus-visible{outline-color:var(--butter)}
 <li><a href="free-coloring-pages/movie-night.pdf" target="_blank" rel="noopener"><span class="sheet"><img src="home/coloring/movie.webp" width="711" height="960" alt="Line drawing to color: Movie Night"></span><b>Movie Night</b><small>From the Comfy Animal Coloring Book</small><span class="btn">Print this page</span></a></li>
 </ul>
 <p class="note">The pages fit letter and A4 paper. They are free for your family, your classroom or your coloring club. Please do not sell them.</p>
+<p class="note"><b>Do you want the whole book to print?</b> <a href="store.html#coloring">See the coloring books as PDF</a>, $4.99 each.</p>
 </div></section>
 
 <section class="band" id="books"><div class="wrap">
