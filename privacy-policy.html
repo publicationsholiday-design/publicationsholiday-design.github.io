@@ -70,7 +70,7 @@ main a{color:#2046C8}
 <div class="crp-top"><div><a class="crp-brand" href="https://planmytravelapp.com/">Cook, Read &amp; Play</a><nav aria-label="Cook, Read &amp; Play"><a href="https://planmytravelapp.com/#cookbooks">Cookbooks</a><a href="https://planmytravelapp.com/#puzzles">Puzzle books</a><a href="https://planmytravelapp.com/#games">Games</a><a href="https://planmytravelapp.com/#apps">Apps</a><a href="https://planmytravelapp.com/#stories">Mysteries and romance</a><a href="https://planmytravelapp.com/#kids">Kids</a><a class="crp-shop" href="https://planmytravelapp.com/store.html">Store <span>up to 50% off</span></a></nav></div></div>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Rhyme Puzzle Studio · Effective date: 18 November 2026 · <a href="terms.html">Terms of Use</a></p>
+  <p class="meta">Rhyme Puzzle Studio · Effective date: 2 January 2027 · <a href="terms.html">Terms of Use</a></p>
 
   <div class="box">
     <p>This privacy policy applies to the following games and apps published by <strong>Rhyme Puzzle Studio</strong>, each called "the game" or "the app" below. Some have a slightly different name on each store, so both names are listed.</p>
@@ -191,6 +191,9 @@ main a{color:#2046C8}
     <li>If you have any request about your data, email us and we will respond.</li>
   </ul>
 
+  <h2 id="website-visits">Visits to our website</h2>
+  <p>Our website planmytravelapp.com uses <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> to count visits. It counts which pages are opened and which links are clicked, the website a visitor comes from, and the browser, system, screen size, language and country. It sets no cookies and does not store IP addresses. This is only about the website, not about our games and apps.</p>
+
   <h2>12. Changes to this policy</h2>
   <p>We may update this policy from time to time, for example when we add a game or app to the list above. Changes will be posted on this page with a new effective date.</p>
 
@@ -200,5 +203,17 @@ main a{color:#2046C8}
 
   <footer>© 2026 Rhyme Puzzle Studio · <a href="terms.html">Terms of Use</a></footer>
 </main>
+<script id="gc-clicks">
+(function(){function ev(p,t){var g=window.goatcounter;if(g&&g.count)g.count({path:p.slice(0,120),title:(t||p).slice(0,120),event:true})}
+function slug(s){return s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function name(a){var l=a.closest('li'),b=(l&&l.querySelector('b'))||a.querySelector('b'),i=a.querySelector('img[alt]');return((b&&b.textContent)||(i&&i.alt.replace(/, (on Amazon|as PDF)$/,''))||a.textContent||'').replace(/\s+/g,' ').trim()}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,n=name(a),m;
+if(m=h.match(/gumroad\.com\/l\/([^\/?#]+)/))ev('click-pdf-'+m[1],'PDF button: '+n);
+else if(/\.amazon\./.test(h)){m=h.match(/\/dp\/(\w+)/);ev('click-amazon-'+(m?m[1]:slug(n)),'Amazon link: '+n)}
+else if(m=h.match(/\/free-(?:coloring|puzzle)-pages\/([^\/]+)\.pdf/))ev('click-free-'+m[1],'Free page: '+n);
+else if(a.matches('.shop,.crp-shop'))ev('click-store-button','Yellow store button')},true);
+addEventListener('load',function(){var h=location.hash.slice(1);if(/^[a-z0-9_-]{2,60}$/i.test(h)&&document.referrer.indexOf(location.host)<0)ev('arrive-'+h,'Came directly to: '+h)})})();
+</script>
+<script data-goatcounter="https://cookreadplay.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

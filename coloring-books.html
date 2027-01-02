@@ -215,5 +215,17 @@ footer :focus-visible{outline-color:var(--butter)}
 
 <footer><div class="wrap"><div><b>Cook, Read &amp; Play</b><p>Part of <a href="./">Cook, Read &amp; Play</a>: cookbooks, puzzles, games and more. Books by Holiday Publications.</p><p><a href="mailto:publicationsholiday@gmail.com">publicationsholiday@gmail.com</a></p></div>
 <div><b>More to read and play</b><ul><li><a href="./#cookbooks">Cookbooks</a></li><li><a href="https://planmytravelapp.com/cookbook-site/">Free recipes</a></li><li><a href="./#puzzles">Puzzle books</a></li><li><a href="kids-stories.html">Kids’ stories</a></li><li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div></div></footer>
+<script id="gc-clicks">
+(function(){function ev(p,t){var g=window.goatcounter;if(g&&g.count)g.count({path:p.slice(0,120),title:(t||p).slice(0,120),event:true})}
+function slug(s){return s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function name(a){var l=a.closest('li'),b=(l&&l.querySelector('b'))||a.querySelector('b'),i=a.querySelector('img[alt]');return((b&&b.textContent)||(i&&i.alt.replace(/, (on Amazon|as PDF)$/,''))||a.textContent||'').replace(/\s+/g,' ').trim()}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,n=name(a),m;
+if(m=h.match(/gumroad\.com\/l\/([^\/?#]+)/))ev('click-pdf-'+m[1],'PDF button: '+n);
+else if(/\.amazon\./.test(h)){m=h.match(/\/dp\/(\w+)/);ev('click-amazon-'+(m?m[1]:slug(n)),'Amazon link: '+n)}
+else if(m=h.match(/\/free-(?:coloring|puzzle)-pages\/([^\/]+)\.pdf/))ev('click-free-'+m[1],'Free page: '+n);
+else if(a.matches('.shop,.crp-shop'))ev('click-store-button','Yellow store button')},true);
+addEventListener('load',function(){var h=location.hash.slice(1);if(/^[a-z0-9_-]{2,60}$/i.test(h)&&document.referrer.indexOf(location.host)<0)ev('arrive-'+h,'Came directly to: '+h)})})();
+</script>
+<script data-goatcounter="https://cookreadplay.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
